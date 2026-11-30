@@ -102,8 +102,8 @@ export function iniciarMaatilda() {
 const VOZ = { indice: {}, tiempos: {}, audio: null, on: true };
 try { VOZ.on = localStorage.getItem('formaate-voz') !== '0'; } catch (e) {}
 async function cargarVoz() {
-  try { VOZ.indice = await fetch('../audio/sim/indice.json?v=ddf7733-202611300949').then(r => r.ok ? r.json() : {}); } catch (e) { VOZ.indice = {}; }
-  for (const [texto, c] of Object.entries(VOZ.indice)) fetch(`../audio/sim/${c.archivo}.json?v=ddf7733-202611300949`).then(r => r.json()).then(j => VOZ.tiempos[texto] = j).catch(() => {});
+  try { VOZ.indice = await fetch('../audio/sim/indice.json?v=53a096c-202611301254').then(r => r.ok ? r.json() : {}); } catch (e) { VOZ.indice = {}; }
+  for (const [texto, c] of Object.entries(VOZ.indice)) fetch(`../audio/sim/${c.archivo}.json?v=53a096c-202611301254`).then(r => r.json()).then(j => VOZ.tiempos[texto] = j).catch(() => {});
 }
 function pararVoz() { if (VOZ.audio) { VOZ.audio.pause(); VOZ.audio = null; } }
 /* devuelve cuántos ms dura el audio de la frase, o 0 si no suena */

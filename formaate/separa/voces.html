@@ -24,7 +24,7 @@ main{padding:12px 24px 40px;display:grid;gap:6px}
 .t{white-space:normal}
 .o{font-size:12px;color:var(--ink2);text-align:right}
 </style>
-<meta name="formaate-version" content="ddf7733-202611300949">
+<meta name="formaate-version" content="53a096c-202611301254">
 </head>
 <body>
 <header>
@@ -58,7 +58,7 @@ function pintar() {
 $('buscar').oninput = pintar;
 $('parar').onclick = () => { enCola = false; audio.pause(); };
 $('todas').onclick = async () => { enCola = true; for (let i = 0; i < frases.length && enCola; i++) { await tocar(i); await new Promise(r => setTimeout(r, 450)); } enCola = false; };
-Promise.all([fetch('../audio/separa/indice.json?v=ddf7733-202611300949').then(r => r.json()), fetch('../voz/frases-separa.json?v=ddf7733-202611300949').then(r => r.ok ? r.json() : []).catch(() => [])]).then(([idx, orden]) => {
+Promise.all([fetch('../audio/separa/indice.json?v=53a096c-202611301254').then(r => r.json()), fetch('../voz/frases-separa.json?v=53a096c-202611301254').then(r => r.ok ? r.json() : []).catch(() => [])]).then(([idx, orden]) => {
   // en el orden de voz/frases-separa.json (el mismo de generar_sim.py --solo), para que el número sirva para regenerarla
   const lista = orden.length ? orden.map(f => f.t) : Object.keys(idx);
   frases = lista.filter(t => idx[t]).map(t => ({ texto: t, archivo: idx[t].archivo, origen: idx[t].origen || '' }));

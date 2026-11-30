@@ -72,11 +72,11 @@ const hablado = s => String(s).replace(/<br\s*\/?>/g, ' ').replace(/<[^>]+>/g, '
   .replace(/[\p{Extended_Pictographic}\u2600-\u27BF\uFE0F\u200D]/gu, '').replace(/\s+/g, ' ').replace(/\s([.,:;!?])/g, '$1').trim();
 function cargarVoz() {
   VOZ.cargada = (async () => {
-    try { VOZ.indice = await fetch('../audio/separa/indice.json?v=ddf7733-202611300949').then(r => r.ok ? r.json() : {}); } catch (e) { VOZ.indice = {}; }
-    await Promise.all(Object.entries(VOZ.indice).map(([t, c]) => fetch(`../audio/separa/${c.archivo}.json?v=ddf7733-202611300949`).then(r => r.json()).then(j => VOZ.tiempos[t] = j).catch(() => {})));
+    try { VOZ.indice = await fetch('../audio/separa/indice.json?v=53a096c-202611301254').then(r => r.ok ? r.json() : {}); } catch (e) { VOZ.indice = {}; }
+    await Promise.all(Object.entries(VOZ.indice).map(([t, c]) => fetch(`../audio/separa/${c.archivo}.json?v=53a096c-202611301254`).then(r => r.json()).then(j => VOZ.tiempos[t] = j).catch(() => {})));
     VOZ.lista = true;
     // número de cada frase (el mismo de voces.html y de generar_sim.py --solo), para el diagnóstico ?voz
-    try { const orden = await fetch('../voz/frases-separa.json?v=ddf7733-202611300949').then(r => r.ok ? r.json() : []); VOZ.numero = Object.fromEntries(orden.map((f, i) => [f.t, i + 1])); } catch (e) {}
+    try { const orden = await fetch('../voz/frases-separa.json?v=53a096c-202611301254').then(r => r.ok ? r.json() : []); VOZ.numero = Object.fromEntries(orden.map((f, i) => [f.t, i + 1])); } catch (e) {}
   })();
   return VOZ.cargada;
 }
@@ -977,7 +977,7 @@ const marca = n => { MARCAS.push([n, Math.round(performance.now() - T0)]); windo
 async function cargar() {
   try {
     CARGA.paso('Contenido del día', 18);
-    D = await fetch('contenido.json?v=ddf7733-202611300949', { cache: 'no-store' }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
+    D = await fetch('contenido.json?v=53a096c-202611301254', { cache: 'no-store' }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
     cargarVoz();   // la voz de Maat se baja aparte: si no hay audios, habla solo con el globo
     var perfilP = import('../../comun/perfil.js').then(P => { PERFIL = P; }).catch(() => {});
     import('./sonido.js').then(m => { SON = { ...SON, ...m }; try { SON.ambiente('menu'); } catch (e) {} /* la música del inicio suena desde la carga */ try { $('bSonido').textContent = SON.estaSilenciado() ? '🔇' : '🔊'; } catch (e) {} }).catch(e => console.warn('sin sonido', e));

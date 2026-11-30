@@ -18,7 +18,7 @@ button{width:40px;height:36px;font:inherit;color:var(--ink);background:#22323a;b
 b{font:700 15px ui-monospace,Menlo,monospace;color:var(--verde)}small{display:block;color:var(--ink2);font-size:12.5px}
 .no{opacity:.5}
 </style>
-<meta name="formaate-version" content="ddf7733-202611300949">
+<meta name="formaate-version" content="53a096c-202611301254">
 </head>
 <body>
 <header><h1>Efectos de SepaR³a</h1><p>Toca ▶ para oír cada efecto. Si alguno no suena real, dime su <b style="font-size:13px">nombre</b> y lo regenero solo.</p></header>
@@ -26,7 +26,7 @@ b{font:700 15px ui-monospace,Menlo,monospace;color:var(--verde)}small{display:bl
 <script>
 const audio = new Audio(), SINTE = ['tomar', 'turno'];
 audio.loop = false;
-fetch('../audio/sfx-separa/indice.json?v=ddf7733-202611300949').then(r => r.json()).then(idx => {
+fetch('../audio/sfx-separa/indice.json?v=53a096c-202611301254').then(r => r.json()).then(idx => {
   document.getElementById('lista').innerHTML = Object.entries(idx).map(([id, v]) => `<div class="f${SINTE.includes(id) ? ' no' : ''}" data-a="${v.archivo}"><button>▶</button><div><b>${id}</b> · ${v.dur} s<small>${v.t}${SINTE.includes(id) ? ' — salió muy bajito: en el juego suena el sintetizado' : ''}</small></div></div>`).join('');
   document.querySelectorAll('.f button').forEach(bt => bt.onclick = () => { const f = bt.parentNode; document.querySelectorAll('.f').forEach(x => x.classList.toggle('sonando', x === f)); audio.src = '../audio/sfx-separa/' + f.dataset.a; audio.play(); });
 }).catch(() => { document.getElementById('lista').textContent = 'No se pudo leer audio/sfx-separa/indice.json'; });

@@ -351,23 +351,58 @@ function moverEtiquetas() {
 /* ---------- bucle ---------- */
 export const CADA_CUADRO = [];
 const reloj = new THREE.Clock();
-/* Si el computador no da abasto (más de ~26 ms por cuadro sostenidos), baja un poco la resolución interna;
-   si sobra, la recupera. En el modo foto no cambia nada. */
-// cambiar la resolución rehace los búferes (se ve un parpadeo): nada en los primeros 8 s después de la carga,
-// y solo si dos mediciones seguidas lo piden (un tirón suelto no cuenta)
+/* Si el computador no da abasto, baja la calidad por pasos; si sobra, recupera resolución (no los efectos, para
+   no ir y venir). Pasos hacia abajo: resolución hasta 1,25× → sin oclusión GTAO → 1× → sin bloom → 0,75×.
+   Si va muy lento (más de ~45 ms por cuadro) actúa a los 1,5 s y sin esperar una segunda medición.
+   Computadores sin tarjeta de video (Chrome dibujando por software) o con ?calidad=baja arrancan ya en lo más bajo.
+   En el modo foto no cambia nada. */
+// cambiar la resolución rehace los búferes (se ve un parpadeo): nada en los primeros segundos después de la carga,
+// y en lo normal solo si dos mediciones seguidas lo piden (un tirón suelto no cuenta)
 const ritmo = { suma: 0, n: 0, maxRazon: razonPixel, desde: Infinity, pide: 0 };
+export const CALIDAD = { pasos: 0, software: false }; window.SIM_CALIDAD = CALIDAD;
+try {
+  const gl = renderer.getContext(), ext = gl.getExtension('WEBGL_debug_renderer_info');
+  const nom = String(ext ? gl.getParameter(ext.UNMASKED_RENDERER_WEBGL) : gl.getParameter(gl.RENDERER));
+  CALIDAD.tarjeta = nom; CALIDAD.software = /swiftshader|llvmpipe|software|basic render|microsoft basic/i.test(nom);
+} catch (e) {}
+function bajarCalidad() {
+  let r = razonPixel;
+  if (r > 1.25) r = Math.max(1.25, r - .25);
+  else if (gtao && gtao.enabled) { gtao.enabled = false; CALIDAD.pasos++; return true; }
+  else if (r > 1) r = 1;
+  else if (bloom && bloom.enabled) { bloom.enabled = false; CALIDAD.pasos++; return true; }
+  else if (r > .75) r = .75;
+  else return false;
+  razonPixel = r; renderer.setPixelRatio(r); if (composer) composer.setPixelRatio(r); tamano(); CALIDAD.pasos++; return true;
+}
+export function calidadBaja() { while (bajarCalidad()); ritmo.maxRazon = razonPixel; }
+if (!FOTO && (CALIDAD.software || /[?&]calidad=baja\b/.test(location.search))) calidadBaja();
+/* Sin tarjeta de video (o ?calidad=minima): además, sin posproceso y sombras recalculadas cada segundo, no en cada
+   cuadro. Y un aviso para que activen la aceleración por hardware del navegador, que es lo que de verdad lo arregla. */
+if (!FOTO && (CALIDAD.software || /[?&]calidad=minima\b/.test(location.search))) {
+  composer = null; gtao = null; bloom = null; CALIDAD.minima = true;
+  renderer.shadowMap.autoUpdate = false; renderer.shadowMap.needsUpdate = true;
+  let ts = 0; CADA_CUADRO.push(dt => { ts += dt; if (ts > 1) { ts = 0; renderer.shadowMap.needsUpdate = true; } });
+}
+if (CALIDAD.software && !FOTO) {
+  const av = document.createElement('div'); av.id = 'avisoLento'; av.setAttribute('role', 'status');
+  av.innerHTML = '<b>Este computador está dibujando el juego sin la tarjeta de video</b>, por eso va lento.<br>En Chrome o Edge: Configuración → Sistema → activa «Usar aceleración por hardware» y vuelve a abrir el navegador. <u>Cerrar</u>';
+  av.style.cssText = 'position:fixed;left:50%;top:14px;transform:translateX(-50%);z-index:99999;max-width:640px;padding:12px 18px;border-radius:12px;background:rgba(120,30,20,.92);color:#fff;font:500 15px/1.4 Barlow,system-ui,sans-serif;box-shadow:0 6px 24px rgba(0,0,0,.4);cursor:pointer;text-align:center';
+  av.onclick = () => av.remove(); document.body.appendChild(av);
+}
 function vigilarRitmo(dt) {
   if (FOTO || MOVIL || document.hidden || performance.now() < ritmo.desde) return;
   ritmo.suma += dt; ritmo.n++;
+  if (ritmo.suma < 1.5) return;
+  const medio = ritmo.suma / ritmo.n;
+  if (medio > .045) { ritmo.suma = 0; ritmo.n = 0; ritmo.pide = 0; bajarCalidad(); return; }
   if (ritmo.suma < 3) return;
-  const medio = ritmo.suma / ritmo.n; ritmo.suma = 0; ritmo.n = 0;
+  ritmo.suma = 0; ritmo.n = 0;
   const pide = medio > .028 ? -1 : medio < .0145 ? 1 : 0;
   if (!pide || pide !== ritmo.pide) { ritmo.pide = pide; return; }
   ritmo.pide = 0;
-  let r = razonPixel;
-  if (pide < 0 && r > 1) r = Math.max(1, r - .25);
-  else if (pide > 0 && r < ritmo.maxRazon) r = Math.min(ritmo.maxRazon, r + .25);
-  if (r !== razonPixel) { razonPixel = r; renderer.setPixelRatio(r); if (composer) composer.setPixelRatio(r); tamano(); }
+  if (pide < 0) { bajarCalidad(); return; }
+  if (razonPixel < ritmo.maxRazon) { const r = Math.min(ritmo.maxRazon, razonPixel + .25); razonPixel = r; renderer.setPixelRatio(r); if (composer) composer.setPixelRatio(r); tamano(); }
 }
 /* Precalentar: compila los materiales de las dos escenas y pinta unos cuadros de cada una (con el posproceso),
    todo detrás de la pantalla de carga. Así la primera vez que algo aparece en cámara no hay tirón ni cuadro negro. */
@@ -379,11 +414,11 @@ export async function precalentar() {
     for (let i = 0; i < 3; i++) { if (composer) composer.render(); else renderer.render(ESC[n].s, cam); await new Promise(r => { requestAnimationFrame(() => r()); setTimeout(r, 120); }); }
   }
   usarEscena(activa, { suave: false });
-  ritmo.desde = performance.now() + 8000;
+  ritmo.desde = performance.now() + 3000;
 }
 function cuadro() {
   requestAnimationFrame(cuadro);
-  const dt = Math.min(.05, reloj.getDelta());
+  const crudo = Math.min(.5, reloj.getDelta()), dt = Math.min(.05, crudo);
   const v = VISTA[estadoMotor.activa], k = 1 - Math.pow(.0016, dt);
   // giro por el camino más corto
   anim.az += (v.az - anim.az) * k; anim.zoom += (v.zoom - anim.zoom) * k; anim.target.lerp(v.target, k);
@@ -392,7 +427,7 @@ function cuadro() {
   if (grado) grado.uniforms.t.value = (grado.uniforms.t.value + 17.3) % 1000;
   if (composer) composer.render(); else renderer.render(ESC[estadoMotor.activa].s, cam);
   moverEtiquetas();
-  vigilarRitmo(dt);
+  vigilarRitmo(crudo);
 }
 export function arrancar() { usarEscena('edificio', { suave: false }); cuadro(); }
 function tamano() {
