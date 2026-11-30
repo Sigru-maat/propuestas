@@ -1,0 +1,21 @@
+{
+  "id": "nacional",
+  "n": "Norma nacional",
+  "version": "Res. MADS 472 de 2017, modificada por la Res. 1257 de 2021",
+  "vigente_desde": "2021-12",
+  "revisar": "MinAmbiente publicó en 2025 un proyecto de resolución que derogaría la 472 y la 1257. Confirmar antes de publicar el juego.",
+  "estado": "por validar",
+  "autoridad": "la autoridad ambiental competente",
+  "dias": "calendario",
+  "obligaciones": {
+    "OB-CLASIFICAR": {"umbral_m2": 2000, "que": "Es gran generador la obra con licencia de construcción y 2.000 m² o más construidos. Si es menor, es pequeño generador.", "ref": "Res. 472 art. 2 (mod. Res. 1257 art. 1)"},
+    "OB-REGISTRO": {"registro": "número único del proyecto", "que": "No hay una inscripción aparte: la autoridad ambiental asigna un número único al proyecto cuando recibe el programa.", "portal": "Radicación ante la autoridad ambiental competente", "ref": "Res. 1257, Anexo I secc. 1"},
+    "OB-PROGRAMA": {"documento": "Programa de Manejo Ambiental de RCD (Anexo I)", "plazo": {"dias": 30, "tipo": "calendario"}, "que": "Se formula con el Anexo I y se presenta a la autoridad 30 días calendario antes de iniciar la obra.", "secciones": ["datos", "prevencion", "proyeccion", "demolicion", "almacenamiento", "aprovechamiento", "gestores"], "ref": "Res. 472 arts. 13 a 15 (mod. Res. 1257 art. 4)"},
+    "OB-PROYECCION": {"que": "Se proyectan los RCD por tipo en toneladas. Sin báscula, con las densidades de la NSR-10 (tabla B.3.2-1).", "ref": "Res. 1257, Anexo I secc. 4"},
+    "OB-GESTORES": {"verificar": "la lista de gestores inscritos que publica la autoridad ambiental", "que": "Solo se entrega a gestores inscritos ante la autoridad ambiental (Anexo IV). La autoridad publica la lista y la actualiza cada trimestre.", "transporte": "La norma nacional no exige registro al transportador: carga cubierta, a ras del platón y sin dispersar partículas.", "pin_transportador": false, "ref": "Res. 472 arts. 6, 16 y 18"},
+    "OB-CIRCULAR": null,
+    "OB-ALMACEN": {"que": "Uno o varios sitios donde se separa por tipo, con barreras visuales, drenaje y control de sedimentos, señalización y control de partículas.", "medidas": ["separacion", "barrera", "drenaje", "senal", "particulas"], "ref": "Res. 472 arts. 5 y 7"},
+    "OB-COMPETENCIA": {"que": "La norma de RCD no fija capacitaciones: el programa describe cómo se gestionan los residuos en la obra y la charla la organiza quien lleva la residencia ambiental.", "certificacion": null, "ref": "Res. 472; libro METARESIDUOS cap. 4"},
+    "OB-META": {"que": "Porcentaje en peso del total de RCD, sin excavación, según la categoría del municipio y el año de terminación.", "tabla": {"Especial": {"2023": 25, "2026": 50, "2030": 75}, "1-3": {"2023": 15, "2026": 30, "2030": 60}, "4-6": {"2023": 5, "2026": 20, "2030": 40}}, "ref": "Res. 472 art. 19 (mod. Res. 1257 art. 9)"}
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "nota": "Lo que hay que hacer, dicho de forma estable. La norma vigente dice cómo se cumple (datos/norma). Las etapas y los momentos se amarran a estos códigos, nunca a un número de anexo.",
+  "lista": [
+    {"id": "OB-CLASIFICAR", "n": "Clasificar el generador"},
+    {"id": "OB-REGISTRO", "n": "Registrar la obra ante la autoridad"},
+    {"id": "OB-PROGRAMA", "n": "Programa de Manejo Ambiental de RCD"},
+    {"id": "OB-PROYECCION", "n": "Proyectar los RCD en toneladas"},
+    {"id": "OB-GESTORES", "n": "Escoger y verificar gestores y transportadores"},
+    {"id": "OB-CIRCULAR", "n": "Comprar material de RCD valorizado"},
+    {"id": "OB-ALMACEN", "n": "Diseñar y construir los sitios de almacenamiento"},
+    {"id": "OB-COMPETENCIA", "n": "Capacitar y verificar la competencia del personal"},
+    {"id": "OB-SEPARAR", "n": "Separar en la fuente"},
+    {"id": "OB-TRANSPORTE", "n": "Transportar bien los RCD"},
+    {"id": "OB-CONSTANCIAS", "n": "Recibir y cotejar constancias"},
+    {"id": "OB-REPORTE", "n": "Reportar a la autoridad"},
+    {"id": "OB-APROVECHAR", "n": "Aprovechar en la obra"},
+    {"id": "OB-RECEPTOR", "n": "Entregar a un receptor"},
+    {"id": "OB-PELIGROSOS", "n": "Manejar los residuos peligrosos"},
+    {"id": "OB-VISITA", "n": "Atender la visita de la autoridad"},
+    {"id": "OB-META", "n": "Cumplir la meta de aprovechamiento"},
+    {"id": "OB-CIERRE", "n": "Cerrar el proyecto ante la autoridad"},
+    {"id": "OB-PROHIBIDO", "n": "Lo que nunca se hace"}
+  ]
+}

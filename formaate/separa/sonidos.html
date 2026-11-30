@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sonidos de SepaR³a</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&display=swap">
+<style>
+  :root { --fondo: #0d1310; --vidrio: rgba(22, 30, 25, .62); --borde: rgba(255, 255, 255, .09); --texto: #e9efe4; --suave: #9aa894; --verde: #7cc24a; --verde2: #5c8f33; }
+  * { box-sizing: border-box; }
+  html { background: var(--fondo); }
+  body { margin: 0; min-height: 100vh; padding: 28px 16px 56px; color: var(--texto); font: 15px/1.45 "Barlow", system-ui, -apple-system, "Segoe UI", sans-serif;
+    background: radial-gradient(1200px 600px at 15% -10%, rgba(124, 194, 74, .16), transparent 60%), radial-gradient(900px 500px at 110% 10%, rgba(26, 159, 217, .10), transparent 60%), var(--fondo); }
+  main { max-width: 900px; margin: 0 auto; }
+  h1 { font-size: 26px; font-weight: 700; margin: 0 0 4px; letter-spacing: .2px; } h1 span { color: var(--verde); }
+  p.sub { color: var(--suave); margin: 0 0 22px; }
+  section { background: var(--vidrio); border: 1px solid var(--borde); border-radius: 16px; padding: 16px 18px; margin-bottom: 14px; backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); box-shadow: 0 10px 30px rgba(0, 0, 0, .25); }
+  h2 { font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: 1.2px; color: var(--verde); margin: 0 0 12px; }
+  .fila { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  button { font: 500 14px "Barlow", system-ui, sans-serif; padding: 8px 13px; border-radius: 10px; border: 1px solid var(--borde); background: rgba(255, 255, 255, .05); color: var(--texto); cursor: pointer; transition: background .15s, border-color .15s; }
+  button:hover { border-color: var(--verde); background: rgba(124, 194, 74, .12); }
+  button.on { background: var(--verde); color: #10200a; border-color: var(--verde); font-weight: 600; }
+  button small { color: var(--suave); font-weight: 400; margin-left: 4px; } button.on small { color: #1e3a12; }
+  .grupo { margin-top: 12px; } .grupo:first-of-type { margin-top: 0; }
+  .grupo b { display: block; font-size: 12px; font-weight: 500; color: var(--suave); margin-bottom: 6px; }
+  label { display: flex; gap: 10px; align-items: center; color: var(--suave); min-width: 240px; }
+  label span { width: 70px; } label output { width: 34px; text-align: right; color: var(--texto); font-variant-numeric: tabular-nums; }
+  input[type=range] { flex: 1; accent-color: var(--verde); }
+  pre { margin: 0; font: 12px/1.5 ui-monospace, Menlo, monospace; color: var(--suave); white-space: pre-wrap; }
+  .nota { color: var(--suave); font-size: 13px; margin: 10px 0 0; }
+</style>
+<meta name="formaate-version" content="ddf7733-202611300949">
+</head>
+<body>
+<main>
+  <h1>Sonidos de Sepa<span>R³</span>a</h1>
+  <p class="sub">Todo se genera en el navegador con Web Audio, sin archivos. Toca cualquier botón para encender el audio.</p>
+
+  <section><h2>Efectos</h2><div id="efectos"></div></section>
+
+  <section><h2>Ambientes y música</h2><div class="fila" id="amb"></div>
+    <p class="nota">Casa: apartamento de una pareja con un bebé y un perro; nevera, el grifo, el bebé que balbucea o se ríe, el perro, la pareja en la cocina, pájaros por la ventana y el barrio lejos. Oficina: silencio de trabajo, con aire acondicionado, teclados, mouse, impresora lejana y grapadora. Cafetería: conversación viva con risas, vajilla, máquina de espresso (molino, bomba, vapor) y microondas. Menú: música en bucle. Cierre: celebración corta. Al cambiar, se funden uno en otro.</p></section>
+
+  <section><h2>Volumen</h2><div class="fila" id="vols" style="gap:14px 24px"></div>
+    <div class="fila" style="margin-top:12px"><button id="mudo">Silenciar todo</button></div></section>
+
+  <section><h2>Diagnóstico</h2><pre id="diag">El audio arranca con el primer clic.</pre></section>
+</main>
+<script type="importmap">{"imports": {"../maatilda.js": "../maatilda.js?v=ddf7733-202611300949", "../comun/perfil.js": "../comun/perfil.js?v=ddf7733-202611300949", "../comun/three/examples/jsm/environments/RoomEnvironment.js": "../comun/three/examples/jsm/environments/RoomEnvironment.js?v=ddf7733-202611300949", "../comun/three/examples/jsm/utils/BufferGeometryUtils.js": "../comun/three/examples/jsm/utils/BufferGeometryUtils.js?v=ddf7733-202611300949", "../comun/three/examples/jsm/math/SimplexNoise.js": "../comun/three/examples/jsm/math/SimplexNoise.js?v=ddf7733-202611300949", "../comun/three/examples/jsm/postprocessing/GTAOPass.js": "../comun/three/examples/jsm/postprocessing/GTAOPass.js?v=ddf7733-202611300949", "../comun/three/examples/jsm/postprocessing/Pass.js": "../comun/three/examples/jsm/postprocessing/Pass.js?v=ddf7733-202611300949", "../comun/three/examples/jsm/postprocessing/UnrealBloomPass.js": "../comun/three/examples/jsm/postprocessing/UnrealBloomPass.js?v=ddf7733-202611300949", "../comun/three/examples/jsm/postprocessing/MaskPass.js": "../comun/three/examples/jsm/postprocessing/MaskPass.js?v=ddf7733-202611300949", "../comun/three/examples/jsm/postprocessing/EffectComposer.js": "../comun/three/examples/jsm/postprocessing/EffectComposer.js?v=ddf7733-202611300949", "../comun/three/examples/jsm/postprocessing/ShaderPass.js": "../comun/three/examples/jsm/postprocessing/ShaderPass.js?v=ddf7733-202611300949", "../comun/three/examples/jsm/postprocessing/OutputPass.js": "../comun/three/examples/jsm/postprocessing/OutputPass.js?v=ddf7733-202611300949", "../comun/three/examples/jsm/postprocessing/RenderPass.js": "../comun/three/examples/jsm/postprocessing/RenderPass.js?v=ddf7733-202611300949", "../comun/three/examples/jsm/geometries/RoundedBoxGeometry.js": "../comun/three/examples/jsm/geometries/RoundedBoxGeometry.js?v=ddf7733-202611300949", "../comun/three/examples/jsm/geometries/DecalGeometry.js": "../comun/three/examples/jsm/geometries/DecalGeometry.js?v=ddf7733-202611300949", "../comun/three/examples/jsm/shaders/GTAOShader.js": "../comun/three/examples/jsm/shaders/GTAOShader.js?v=ddf7733-202611300949", "../comun/three/examples/jsm/shaders/PoissonDenoiseShader.js": "../comun/three/examples/jsm/shaders/PoissonDenoiseShader.js?v=ddf7733-202611300949", "../comun/three/examples/jsm/shaders/OutputShader.js": "../comun/three/examples/jsm/shaders/OutputShader.js?v=ddf7733-202611300949", "../comun/three/examples/jsm/shaders/CopyShader.js": "../comun/three/examples/jsm/shaders/CopyShader.js?v=ddf7733-202611300949", "../comun/three/examples/jsm/shaders/LuminosityHighPassShader.js": "../comun/three/examples/jsm/shaders/LuminosityHighPassShader.js?v=ddf7733-202611300949", "../comun/three/examples/jsm/loaders/GLTFLoader.js": "../comun/three/examples/jsm/loaders/GLTFLoader.js?v=ddf7733-202611300949", "../comun/three/build/three.module.js": "../comun/three/build/three.module.js?v=ddf7733-202611300949", "../simrcd/js/sonido.js": "../simrcd/js/sonido.js?v=ddf7733-202611300949", "../simrcd/js/ui.js": "../simrcd/js/ui.js?v=ddf7733-202611300949", "../simrcd/js/e00.js": "../simrcd/js/e00.js?v=ddf7733-202611300949", "../simrcd/js/mundo.js": "../simrcd/js/mundo.js?v=ddf7733-202611300949", "../simrcd/js/e01.js": "../simrcd/js/e01.js?v=ddf7733-202611300949", "../simrcd/js/oficina.js": "../simrcd/js/oficina.js?v=ddf7733-202611300949", "../simrcd/js/docs.js": "../simrcd/js/docs.js?v=ddf7733-202611300949", "../simrcd/js/personas.js": "../simrcd/js/personas.js?v=ddf7733-202611300949", "../simrcd/js/vehiculos.js": "../simrcd/js/vehiculos.js?v=ddf7733-202611300949", "../simrcd/js/sim.js": "../simrcd/js/sim.js?v=ddf7733-202611300949", "../simrcd/js/geo.js": "../simrcd/js/geo.js?v=ddf7733-202611300949", "../simrcd/js/tex.js": "../simrcd/js/tex.js?v=ddf7733-202611300949", "../simrcd/js/motor.js": "../simrcd/js/motor.js?v=ddf7733-202611300949", "../simrcd/js/main.js": "../simrcd/js/main.js?v=ddf7733-202611300949", "../simrcd/js/momentos.js": "../simrcd/js/momentos.js?v=ddf7733-202611300949", "../simrcd/js/trazado.js": "../simrcd/js/trazado.js?v=ddf7733-202611300949", "../simrcd/js/fotos.js": "../simrcd/js/fotos.js?v=ddf7733-202611300949", "../simrcd/js/prueba-auto.js": "../simrcd/js/prueba-auto.js?v=ddf7733-202611300949", "../simrcd/js/etapa.js": "../simrcd/js/etapa.js?v=ddf7733-202611300949", "../simrcd/js/cielo.js": "../simrcd/js/cielo.js?v=ddf7733-202611300949", "../simrcd/js/estado.js": "../simrcd/js/estado.js?v=ddf7733-202611300949", "../simrcd/js/obra.js": "../simrcd/js/obra.js?v=ddf7733-202611300949", "./js/sonido.js": "./js/sonido.js?v=ddf7733-202611300949", "./js/juego.js": "./js/juego.js?v=ddf7733-202611300949", "./js/gente.js": "./js/gente.js?v=ddf7733-202611300949", "./js/prueba-auto.js": "./js/prueba-auto.js?v=ddf7733-202611300949", "./js/residuos3d.js": "./js/residuos3d.js?v=ddf7733-202611300949", "./js/3d/geo.js": "./js/3d/geo.js?v=ddf7733-202611300949", "./js/3d/edificio-armar.js": "./js/3d/edificio-armar.js?v=ddf7733-202611300949", "./js/3d/tex.js": "./js/3d/tex.js?v=ddf7733-202611300949", "./js/3d/motor.js": "./js/3d/motor.js?v=ddf7733-202611300949", "./js/3d/cielo.js": "./js/3d/cielo.js?v=ddf7733-202611300949", "./js/res/hogar.js": "./js/res/hogar.js?v=ddf7733-202611300949", "./js/res/oficina.js": "./js/res/oficina.js?v=ddf7733-202611300949", "./js/res/casa.js": "./js/res/casa.js?v=ddf7733-202611300949", "./js/res/punto.js": "./js/res/punto.js?v=ddf7733-202611300949", "./js/amb/cafeteria.js": "./js/amb/cafeteria.js?v=ddf7733-202611300949", "./js/amb/oficina.js": "./js/amb/oficina.js?v=ddf7733-202611300949", "./js/amb/lavaplatos.js": "./js/amb/lavaplatos.js?v=ddf7733-202611300949", "./js/amb/edificio.js": "./js/amb/edificio.js?v=ddf7733-202611300949", "./js/amb/logo.js": "./js/amb/logo.js?v=ddf7733-202611300949", "./js/amb/casa.js": "./js/amb/casa.js?v=ddf7733-202611300949"}}</script>
+<script type="module">
+import * as S from './js/sonido.js';
+const $ = id => document.getElementById(id);
+const GRUPOS = [
+  ['Interfaz', [['boton', 'Botón'], ['hover', 'Pasar por encima'], ['globo', 'Globo de Maat'], ['transicion', 'Cambio de ambiente']]],
+  ['Residuos', [['tomar', 'Tomar'], ['tapa', 'Abrir tapa'], ['soltar_blanco', 'A la blanca', 'plástico o papel'], ['soltar_negro', 'A la negra', 'bolsa'], ['soltar_verde', 'A la verde', 'orgánico'], ['soltar_especial', 'Posconsumo', 'metal o vidrio']]],
+  ['Agua', [['vaciar', 'Vaciar', 'líquido al lavaplatos'], ['lavar', 'Lavar', 'chorro y frote']]],
+  ['Juego', [['acierto', 'Acierto'], ['error', 'Error'], ['resta', 'Pierden puntos'], ['racha', 'Racha'], ['momento', 'Momento de decisión'], ['turno', 'Cambio de turno'], ['pitazo', 'Pitazo inicial'], ['fin_turno', 'Fin del turno', 'doble pitazo'], ['tic', 'Tic', 'una vez por llamada']]],
+  ['Cierre', [['redoble', 'Redoble'], ['aplausos', 'Aplausos'], ['fanfarria', 'Fanfarria']]],
+];
+const MATS = [['plastico', 'Plástico', 'botella hueca'], ['vidrio', 'Vidrio', 'frasco'], ['metal', 'Metal', 'lata'], ['papel', 'Papel', 'o cartón'], ['organico', 'Orgánico'], ['textil', 'Textil', 'ropa'], ['sanitario', 'Sanitario', 'papel higiénico'], ['electronico', 'Electrónico', 'aparato'], ['madera', 'Madera'], ['peligroso', 'Peligroso', 'pilas o bombillo']];
+const AMB = [['casa', 'Casa'], ['oficina', 'Oficina'], ['cafeteria', 'Cafetería'], ['menu', 'Música del menú'], ['cierre', 'Música de cierre'], [null, 'Apagar']];
+const boton = (txt, extra, fn) => { const b = document.createElement('button'); b.innerHTML = txt + (extra ? ` <small>${extra}</small>` : ''); b.onclick = () => { S.iniciarSonido(); fn(b); }; return b; };
+
+for (const [titulo, lista] of GRUPOS) {
+  const g = document.createElement('div'); g.className = 'grupo'; g.innerHTML = `<b>${titulo}</b>`; const f = document.createElement('div'); f.className = 'fila'; g.append(f);
+  for (const [n, txt, extra] of lista) { const b = boton(txt, extra, () => S.sfx(n)); if (n === 'hover') b.onmouseenter = () => S.sfx('hover'); f.append(b); }
+  if (titulo === 'Cierre') f.append(boton('Cortar redoble', '', () => S.pararRedoble()));
+  if (titulo === 'Juego') f.append(boton('Una jugada completa', 'tomar → tapa → blanca → acierto', () => {
+    S.sfx('tomar'); setTimeout(() => S.sfx('tapa'), 450); setTimeout(() => S.sfx('soltar_blanco'), 900); setTimeout(() => S.sfx('acierto'), 1350); }));
+  if (titulo === 'Cierre') f.append(boton('Revelar', 'redoble → acierto', () => { const parar = S.sfx('redoble'); setTimeout(() => { parar(); S.sfx('acierto'); }, 1500); }));
+  $('efectos').append(g);
+  if (titulo === 'Interfaz') {   // la caída según el material, justo después
+    const g2 = document.createElement('div'); g2.className = 'grupo'; g2.innerHTML = '<b>Caída a la caneca según el material · sfx(\'caer\', {mat})</b>'; const f2 = document.createElement('div'); f2.className = 'fila'; g2.append(f2);
+    for (const [m, txt, extra] of MATS) f2.append(boton(txt, extra, () => S.sfx('caer', { mat: m })));
+    $('efectos').append(g2);
+  }
+}
+$('efectos').querySelectorAll('.grupo').forEach(g => { if (g.querySelector('b').textContent === 'Juego') {
+  const f = g.querySelector('.fila'); f.append(boton('Últimos 10 segundos', 'tic ×10 → fin del turno', () => { for (let i = 0; i < 10; i++) setTimeout(() => S.sfx('tic'), i * 1000); setTimeout(() => S.sfx('fin_turno'), 10000); })); } });
+const ambBotones = [];
+for (const [n, txt] of AMB) { const b = boton(txt, '', () => { S.ambiente(n); marcar(); }); b.dataset.n = n ?? ''; ambBotones.push(b); $('amb').append(b); }
+function marcar() { const a = S.ambienteActual() ?? ''; for (const b of ambBotones) b.classList.toggle('on', !!a && b.dataset.n === a); }
+
+for (const [canal, txt] of [['musica', 'Música'], ['ambiente', 'Ambiente'], ['efectos', 'Efectos']]) {
+  const l = document.createElement('label'), v = Math.round(S.obtVolumen(canal) * 100);
+  l.innerHTML = `<span>${txt}</span><input type="range" min="0" max="100" value="${v}"><output>${v}</output>`;
+  const r = l.querySelector('input'), o = l.querySelector('output');
+  r.oninput = () => { S.volumen(canal, r.value / 100); o.textContent = r.value; if (canal === 'efectos') S.sfx('boton'); };
+  $('vols').append(l);
+}
+const pintarMudo = () => { $('mudo').textContent = S.estaSilenciado() ? 'Activar el sonido' : 'Silenciar todo'; $('mudo').classList.toggle('on', S.estaSilenciado()); };
+$('mudo').onclick = () => { S.iniciarSonido(); S.silencio(!S.estaSilenciado()); pintarMudo(); };
+pintarMudo();
+
+setInterval(() => { const d = S.diagnostico(); marcar();
+  $('diag').textContent = `audio: ${d.estado} · ambiente: ${d.ambiente ?? '—'} · nodos vivos: ${d.nodos} · sonando: ${d.golpes}${d.silencio ? ' · en silencio' : ''}\nfallas: ${d.fallas}${d.ultimaFalla ? '\n' + d.ultimaFalla : ''}`; }, 500);
+</script>
+</body>
+</html>

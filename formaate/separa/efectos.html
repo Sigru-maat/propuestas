@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Efectos de SepaR³a</title>
+<!-- Herramienta para oír los efectos grabados con ElevenLabs (audio/sfx-separa/), uno por uno, con su descripción.
+     Si uno no suena real, se dice su nombre y se regenera solo ese (voz/generar_sfx.py --solo nombre). No es parte del juego. -->
+<style>
+:root{--bg:#0f171b;--card:#18242a;--ink:#eef3f1;--ink2:#a9b8b4;--verde:#7cc24a;--borde:rgba(255,255,255,.1)}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+header{position:sticky;top:0;background:var(--bg);padding:18px 24px 12px;border-bottom:1px solid var(--borde)}
+h1{margin:0 0 4px;font-size:22px}header p{margin:0;color:var(--ink2)}
+main{padding:12px 24px 40px;display:grid;gap:6px;grid-template-columns:repeat(auto-fill,minmax(340px,1fr))}
+.f{display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:center;background:var(--card);border:1px solid var(--borde);border-radius:10px;padding:10px 12px}
+.f.sonando{border-color:var(--verde);box-shadow:0 0 0 1px var(--verde)}
+button{width:40px;height:36px;font:inherit;color:var(--ink);background:#22323a;border:1px solid var(--borde);border-radius:8px;cursor:pointer}
+b{font:700 15px ui-monospace,Menlo,monospace;color:var(--verde)}small{display:block;color:var(--ink2);font-size:12.5px}
+.no{opacity:.5}
+</style>
+<meta name="formaate-version" content="ddf7733-202611300949">
+</head>
+<body>
+<header><h1>Efectos de SepaR³a</h1><p>Toca ▶ para oír cada efecto. Si alguno no suena real, dime su <b style="font-size:13px">nombre</b> y lo regenero solo.</p></header>
+<main id="lista">Cargando…</main>
+<script>
+const audio = new Audio(), SINTE = ['tomar', 'turno'];
+audio.loop = false;
+fetch('../audio/sfx-separa/indice.json?v=ddf7733-202611300949').then(r => r.json()).then(idx => {
+  document.getElementById('lista').innerHTML = Object.entries(idx).map(([id, v]) => `<div class="f${SINTE.includes(id) ? ' no' : ''}" data-a="${v.archivo}"><button>▶</button><div><b>${id}</b> · ${v.dur} s<small>${v.t}${SINTE.includes(id) ? ' — salió muy bajito: en el juego suena el sintetizado' : ''}</small></div></div>`).join('');
+  document.querySelectorAll('.f button').forEach(bt => bt.onclick = () => { const f = bt.parentNode; document.querySelectorAll('.f').forEach(x => x.classList.toggle('sonando', x === f)); audio.src = '../audio/sfx-separa/' + f.dataset.a; audio.play(); });
+}).catch(() => { document.getElementById('lista').textContent = 'No se pudo leer audio/sfx-separa/indice.json'; });
+</script>
+</body>
+</html>

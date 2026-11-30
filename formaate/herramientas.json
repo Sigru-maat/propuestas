@@ -1,0 +1,56 @@
+{
+  "nota": "Catálogo del portal ForMAATe. Para sumar una herramienta: su carpeta en artefactos/formaate/<id>/, su sello en marca/ y una entrada aquí. estado: activo (se juega) o pronto (se muestra bloqueada). progreso: la clave con que la herramienta guarda su avance (comun/perfil.js). seguir (opcional): la dirección que retoma lo guardado; si existe, la tarjeta muestra «Seguir» y el enlace «Empezar de nuevo». soloJugar (opcional): la tarjeta siempre dice «Jugar» y empieza desde el principio, sin «Seguir» ni «Volver a jugar» (SepaR³a: cada clase es una sola sesión). demo (opcional): la herramienta todavía no está completa; la tarjeta dice «Ver demo» y lleva la etiqueta del campo etiqueta. El orden de la lista es el orden del carrusel del portal.",
+  "herramientas": [
+    {
+      "id": "separa",
+      "nombre": "SepaR³a",
+      "tipo": "Juego por equipos",
+      "descripcion": "Separa los residuos de la casa, la oficina y la cafetería: elige la caneca correcta, vacía y lava lo aprovechable y aprende a reducir y reutilizar. Por equipos, contra el reloj, con Maat de guía.",
+      "sello": "marca/separa.svg",
+      "portada": "comun/portadas/separa.jpg",
+      "url": "separa/",
+      "estado": "activo",
+      "duracion": "",
+      "detalle": "Casa, oficina y cafetería · 1 a 4 equipos",
+      "soloJugar": true
+    },
+    {
+      "id": "simrcd",
+      "nombre": "Sim RCD",
+      "tipo": "Simulador de obra",
+      "descripcion": "Vive todas las etapas de una obra de vivienda, de los estudios a la entrega, y maneja sus residuos de construcción y demolición como manda la norma. Maat te guía en cada paso.",
+      "sello": "marca/sim-rcd.svg",
+      "portada": "comun/portadas/simrcd.jpg",
+      "url": "simrcd/?demo=1",
+      "estado": "activo",
+      "duracion": "",
+      "detalle": "Demo: Etapa 0 · estudios, diseños, licencia y trámites",
+      "demo": true,
+      "etiqueta": "Demo"
+    },
+    {
+      "id": "simremodela",
+      "nombre": "SimRemodela",
+      "tipo": "Próximamente",
+      "descripcion": "Gestión de residuos en remodelaciones y restauraciones.",
+      "sello": "marca/sim-remodela.svg",
+      "portada": "",
+      "url": "",
+      "estado": "pronto",
+      "duracion": "",
+      "detalle": ""
+    },
+    {
+      "id": "simhseq",
+      "nombre": "SimHSEQ",
+      "tipo": "Próximamente",
+      "descripcion": "Seguridad, salud, ambiente y calidad en la obra: los riesgos, los permisos y el día a día del HSEQ.",
+      "sello": "marca/sim-hseq.svg",
+      "portada": "",
+      "url": "",
+      "estado": "pronto",
+      "duracion": "",
+      "detalle": ""
+    }
+  ]
+}

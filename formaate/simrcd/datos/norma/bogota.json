@@ -1,0 +1,22 @@
+{
+  "id": "bogota",
+  "n": "Bogotá",
+  "capa_de": "nacional",
+  "version": "Decreto Distrital 646 de 2025, Título 8 (compila el Decreto 507 de 2023)",
+  "vigente_desde": "2025",
+  "revisar": "No se confirmó si funcionan los módulos de NTR y QR en tiempo real del aplicativo de la SDA.",
+  "estado": "por validar",
+  "autoridad": "la Secretaría Distrital de Ambiente (SDA)",
+  "dias": "hábiles",
+  "obligaciones": {
+    "OB-CLASIFICAR": {"que": "El mismo umbral de 2.000 m². En Bogotá, el pequeño generador con licencia tiene las mismas obligaciones que el grande.", "ref": "D. 646 arts. 217 y 246"},
+    "OB-REGISTRO": {"registro": "PIN-GEN", "que": "Registrarse en el aplicativo web de RCD de la SDA y obtener el PIN-GEN, 30 días hábiles antes de iniciar la obra.", "portal": "Aplicativo web de RCD de la SDA", "plazo": {"dias": 30, "tipo": "hábiles"}, "ref": "D. 646 art. 246 num. 1"},
+    "OB-PROGRAMA": {"documento": "Programa de Manejo Ambiental de RCD (Anexo 1)", "plazo": {"dias": 30, "tipo": "hábiles"}, "que": "Se elabora y se carga en el aplicativo con el Anexo 1, 30 días hábiles antes de iniciar. La SDA hace un único requerimiento de ajustes.", "ref": "D. 646 art. 246 num. 2"},
+    "OB-PROYECCION": {"que": "Igual que la norma nacional, por los códigos 01 y 02 del Anexo 0.", "ref": "D. 646 art. 258"},
+    "OB-GESTORES": {"verificar": "el Directorio Ambiental RCD de la SDA", "que": "Solo se entrega a gestores con PIN vigente, verificados en el Directorio Ambiental RCD de la SDA. Los transportadores se verifican por QR o placa.", "transporte": "Cada vehículo necesita PIN-TRANS y QR visible, carga 10 cm bajo el borde y cubierta, y constancia provisional (Anexo 2).", "pin_transportador": true, "ref": "D. 646 arts. 242, 246 num. 7 y 8, 248 a 253"},
+    "OB-CIRCULAR": {"que": "Comprar material de RCD valorizado a proveedores con PIN-PROV, que entregan la constancia del Anexo 6. En edificaciones, 5 % del peso del material, creciendo cada año.", "meta": 5, "documento": "Anexo 6", "ref": "D. 646 art. 260"},
+    "OB-ALMACEN": {"que": "Lo de la norma nacional, más lo de la guía de la SDA: cerramiento, acopios cubiertos, humectación, lavado de llantas, protección de sumideros y canecas por colores. En espacio público, máximo 24 horas.", "medidas": ["separacion", "barrera", "drenaje", "senal", "particulas", "cubierta", "llantas", "sumideros", "cerramiento"], "ref": "D. 646 art. 241; Guía de Manejo Ambiental de la SDA"},
+    "OB-COMPETENCIA": {"que": "El personal que manipula RCD debe tener la certificación de competencia laboral «Separar escombros según procedimiento técnico y normativa ambiental» (SENA u otro organismo).", "certificacion": "Certificación de competencia laboral en separación de escombros", "ref": "D. 646 art. 246 num. 13"},
+    "OB-META": {"que": "Porcentaje en peso, sin excavación, según el año de terminación. Lo que va a disposición final no cuenta.", "por_anio": {"2025": 40, "2026": 50, "2027": 55, "2028": 60}, "ref": "D. 646 art. 258"}
+  }
+}

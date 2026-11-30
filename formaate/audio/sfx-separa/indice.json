@@ -1,0 +1,247 @@
+{
+ "boton-1": {
+  "archivo": "boton-1.mp3",
+  "dur": 0.5,
+  "h": "e8685019cd3e",
+  "modelo": "eleven_text_to_sound_v3",
+  "t": "Soft subtle UI click, single short tap on a modern touchscreen button, clean, dry, no reverb"
+ },
+ "boton-2": {
+  "archivo": "boton-2.mp3",
+  "dur": 0.5,
+  "h": "c2b3d618d422",
+  "modelo": "eleven_text_to_sound_v3",
+  "t": "Gentle soft plastic button click, short and crisp, minimal interface sound"
+ },
+ "tomar": {
+  "archivo": "tomar.mp3",
+  "dur": 0.5,
+  "h": "d8d76f3b4464",
+  "modelo": "eleven_text_to_sound_v3",
+  "t": "Small light object picked up from a wooden table, short soft lift"
+ },
+ "pitazo": {
+  "archivo": "pitazo.mp3",
+  "dur": 1.0,
+  "h": "4526161b7951",
+  "modelo": "eleven_text_to_sound_v3",
+  "t": "Single short referee whistle blow, sports start signal, clear and bright"
+ },
+ "fin_turno": {
+  "archivo": "fin_turno.mp3",
+  "dur": 1.5,
+  "h": "eef8ce83b4b7",
+  "modelo": "eleven_text_to_sound_v3",
+  "t": "Referee whistle, two short blows, end of play"
+ },
+ "tic": {
+  "archivo": "tic.mp3",
+  "dur": 0.5,
+  "h": "67e4d4b7a42a",
+  "modelo": "eleven_text_to_sound_v3",
+  "t": "Single mechanical clock tick, close and dry"
+ },
+ "acierto": {
+  "archivo": "acierto.mp3",
+  "dur": 1.0,
+  "h": "9288e0d58273",
+  "modelo": "eleven_text_to_sound_v3",
+  "t": "Bright pleasant positive chime, correct answer, soft bell, warm game reward"
+ },
+ "resta": {
+  "archivo": "resta.mp3",
+  "dur": 1.0,
+  "h": "d7d701033bab",
+  "modelo": "eleven_text_to_sound_v3",
+  "t": "Soft low wrong answer buzz, gentle negative game notification, not harsh"
+ },
+ "tapa": {
+  "archivo": "tapa.mp3",
+  "dur": 1.0,
+  "h": "93b7096d3606",
+  "modelo": "eleven_text_to_sound_v3",
+  "t": "Pedal trash can lid opening, foot pedal press and plastic lid flips open"
+ },
+ "caer-plastico": {
+  "archivo": "caer-plastico.mp3",
+  "dur": 1.0,
+  "h": "f9fd27eb58db",
+  "modelo": "eleven_text_to_sound_v3",
+  "t": "Empty plastic bottle dropped into a trash bin, hollow plastic bounce"
+ },
+ "caer-vidrio": {
+  "archivo": "caer-vidrio.mp3",
+  "dur": 1.0,
+  "h": "d7492e83d103",
+  "modelo": "eleven_text_to_sound_v3",
+  "t": "Glass jar dropped into a recycling bin, clink of glass, not breaking"
+ },
+ "caer-metal": {
+  "archivo": "caer-metal.mp3",
+  "dur": 1.0,
+  "h": "4140bbca0cdc",
+  "modelo": "eleven_text_to_sound_v3",
+  "t": "Empty aluminum can dropped into a bin, metallic clank"
+ },
+ "caer-papel": {
+  "archivo": "caer-papel.mp3",
+  "dur": 1.0,
+  "h": "605134e953af",
+  "modelo": "eleven_text_to_sound_v3",
+  "t": "Cardboard box and paper dropped into a bin, soft papery thud"
+ },
+ "caer-organico": {
+  "archivo": "caer-organico.mp3",
+  "dur": 1.0,
+  "h": "adf3ec782093",
+  "modelo": "eleven_text_to_sound_v3",
+  "t": "Food scraps and banana peel dropped into a compost bin, soft wet thud"
+ },
+ "caer-textil": {
+  "archivo": "caer-textil.mp3",
+  "dur": 1.0,
+  "h": "0caafb31a434",
+  "modelo": "eleven_text_to_sound_v3",
+  "t": "Soft cloth fabric dropped into a bin, muffled soft thump"
+ },
+ "caer-electronico": {
+  "archivo": "caer-electronico.mp3",
+  "dur": 1.0,
+  "h": "a42441260bbc",
+  "modelo": "eleven_text_to_sound_v3",
+  "t": "Small electronic device with a cable dropped into a plastic box, clatter"
+ },
+ "caer-peligroso": {
+  "archivo": "caer-peligroso.mp3",
+  "dur": 1.0,
+  "h": "a86ca699c3dd",
+  "modelo": "eleven_text_to_sound_v3",
+  "t": "Used batteries dropped into a plastic collection container, small rattling clicks"
+ },
+ "vaciar": {
+  "archivo": "vaciar.mp3",
+  "dur": 1.5,
+  "h": "dd486aed5465",
+  "modelo": "eleven_text_to_sound_v3",
+  "t": "Pouring the last bit of liquid from a bottle into a stainless steel kitchen sink, short splash"
+ },
+ "lavar": {
+  "archivo": "lavar.mp3",
+  "dur": 2.0,
+  "h": "86a57e4f57df",
+  "modelo": "eleven_text_to_sound_v3",
+  "t": "Kitchen faucet running briefly while rinsing a plastic container, quick scrub"
+ },
+ "momento": {
+  "archivo": "momento.mp3",
+  "dur": 1.0,
+  "h": "faaf606915d2",
+  "modelo": "eleven_text_to_sound_v3",
+  "t": "Soft magical pop-up whoosh, a card appears on screen, game interface"
+ },
+ "redoble": {
+  "archivo": "redoble.mp3",
+  "dur": 2.0,
+  "h": "4997ba63836a",
+  "modelo": "eleven_text_to_sound_v3",
+  "t": "Short snare drum roll building suspense, game show"
+ },
+ "turno": {
+  "archivo": "turno.mp3",
+  "dur": 1.0,
+  "h": "f33a5e691f8f",
+  "modelo": "eleven_text_to_sound_v3",
+  "t": "Desk service bell, single ding, hotel counter bell"
+ },
+ "racha": {
+  "archivo": "racha.mp3",
+  "dur": 1.5,
+  "h": "883e51ce85fd",
+  "modelo": "eleven_text_to_sound_v3",
+  "t": "Upbeat sparkling combo streak, rising magical chimes, video game bonus"
+ },
+ "globo": {
+  "archivo": "globo.mp3",
+  "dur": 0.5,
+  "h": "376ca4d441db",
+  "modelo": "eleven_text_to_sound_v3",
+  "t": "Tiny soft bubble pop, a speech balloon appears, cute interface"
+ },
+ "transicion": {
+  "archivo": "transicion.mp3",
+  "dur": 1.5,
+  "h": "264a692b768f",
+  "modelo": "eleven_text_to_sound_v3",
+  "t": "Soft airy whoosh transition, smooth swipe"
+ },
+ "aplausos": {
+  "archivo": "aplausos.mp3",
+  "dur": 5.0,
+  "h": "d99d17222d3a",
+  "modelo": "eleven_text_to_sound_v3",
+  "t": "Group of about twenty people applauding and cheering warmly indoors"
+ },
+ "cohete-1": {
+  "archivo": "cohete-1.mp3",
+  "dur": 2.0,
+  "h": "41339884af65",
+  "modelo": "eleven_text_to_sound_v3",
+  "t": "Firework rocket launch, whistling as it ascends into the night sky, outdoor, realistic"
+ },
+ "cohete-2": {
+  "archivo": "cohete-2.mp3",
+  "dur": 2.0,
+  "h": "3f36d16c673a",
+  "modelo": "eleven_text_to_sound_v3",
+  "t": "Firework mortar launch thump followed by a rising whistle, outdoor, realistic"
+ },
+ "estallido-1": {
+  "archivo": "estallido-1.mp3",
+  "dur": 3.0,
+  "h": "57882975b3ec",
+  "modelo": "eleven_text_to_sound_v3",
+  "t": "Big firework explosion boom in the night sky with crackling sparkles falling, outdoor, realistic"
+ },
+ "estallido-2": {
+  "archivo": "estallido-2.mp3",
+  "dur": 3.0,
+  "h": "127987a3df46",
+  "modelo": "eleven_text_to_sound_v3",
+  "t": "Firework burst with a deep boom and a long crackling glitter tail, distant echo, realistic"
+ },
+ "estallido-3": {
+  "archivo": "estallido-3.mp3",
+  "dur": 3.0,
+  "h": "a9e1f928d0f0",
+  "modelo": "eleven_text_to_sound_v3",
+  "t": "Large peony firework explosion, powerful bang echoing across the city, crackle, realistic"
+ },
+ "fuegos-show": {
+  "archivo": "fuegos-show.mp3",
+  "dur": 12.0,
+  "h": "e56ddc327347",
+  "modelo": "eleven_text_to_sound_v3",
+  "t": "Grand fireworks show finale at night, many booms, crackles and whistles, happy crowd cheering in the distance, outdoor, realistic"
+ },
+ "amb-casa": {
+  "archivo": "amb-casa.mp3",
+  "dur": 30,
+  "h": "87e6a3f38ce9",
+  "modelo": "eleven_text_to_sound_v3",
+  "t": "Calm apartment kitchen and living room ambience in the morning: soft refrigerator hum, birds chirping and distant city traffic through an open window, occasional quiet dish clink, a baby softly babbling now and then, cozy and peaceful, no music"
+ },
+ "amb-oficina": {
+  "archivo": "amb-oficina.mp3",
+  "dur": 30,
+  "h": "9308a935acd3",
+  "modelo": "eleven_text_to_sound_v3",
+  "t": "Quiet modern office room tone: air conditioning hum, gentle keyboard typing, occasional mouse clicks, a printer working in the distance, colleagues talking softly and unintelligibly, calm, no music"
+ },
+ "amb-cafeteria": {
+  "archivo": "amb-cafeteria.mp3",
+  "dur": 30,
+  "h": "ed97cba0ced8",
+  "modelo": "eleven_text_to_sound_v3",
+  "t": "Busy small cafe at lunchtime ambience: espresso machine steaming, cups and cutlery clinking, lively unintelligible conversations, light street noise outside, warm atmosphere, no music"
+ }
+}

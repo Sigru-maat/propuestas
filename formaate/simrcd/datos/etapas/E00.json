@@ -1,0 +1,552 @@
+{
+  "id": "E00",
+  "n": "Estudios, diseños, licencia y trámites",
+  "corto": "Estudios y diseños",
+  "estado": "por validar",
+  "dias": 178,
+  "nota_textos": "Las palabras entre llaves las llena la norma escogida (nacional o Bogotá). Así, si la norma cambia, el texto se actualiza solo.",
+  "maatilda": {
+    "intro": "Te doy la bienvenida al proyecto. Todavía no hay obra: hay un terreno, un equipo y seis meses para dejar todo listo. Antes de mover una pala, hay que saber cuánto residuo va a salir, dónde se va a guardar y a quién se le va a entregar.",
+    "reunion": "Esta es la reunión de arranque. La directora reparte las tareas. Las que tienen tu nombre son tuyas: te aviso cuando llegue el momento de cada una.",
+    "campo": "El topógrafo y el equipo de suelos están en el proyecto. Mira lo que sale en cada sondeo: lo que hay enterrado también es responsabilidad del proyecto.",
+    "licencia": "Llegó la licencia de construcción. Ahora la sala de ventas trabaja hasta el punto de equilibrio.",
+    "cierre": "El proyecto ya puede empezar la obra. Todo lo que quedó en la carpeta se usa desde mañana: el plano dice dónde se construyen los puntos de almacenamiento.",
+    "pausa": "La obra te espera. Cuando quieras, sigue.",
+    "limpieza": {
+      "enterrados": "Antes de la obra hay que limpiar el terreno del proyecto. Mira: la retro saca el relleno y la cuadrilla separa la llanta y el plástico. Voy a acelerar, pero fíjate en qué sale hacia dónde.",
+      "contaminado": "Antes de la obra hay que retirar la tierra contaminada. Primero se delimita, luego se excava con protección y se empaca en bolsas rotuladas. Voy a acelerar; fíjate en el orden."
+    }
+  },
+  "reunion": {
+    "lugar": "Sala de juntas de la constructora",
+    "asisten": [
+      "director",
+      "residente",
+      "arquitecto",
+      "suelos",
+      "compras"
+    ],
+    "dialogo": [
+      {
+        "quien": "director",
+        "t": "Buenos días. El proyecto tiene licencia en trámite y la obra empieza en seis meses. Vamos a repartir lo que toca."
+      },
+      {
+        "quien": "suelos",
+        "t": "La otra semana vamos al proyecto con topografía y hacemos tres sondeos."
+      },
+      {
+        "quien": "arquitecto",
+        "t": "Con eso cierro la implantación: torre, acceso, campamento y zonas libres."
+      },
+      {
+        "quien": "director",
+        "t": "Residente: usted arma todo lo de residuos. Clasificar el generador, la proyección, los puntos de almacenamiento, los gestores y el programa."
+      },
+      {
+        "quien": "compras",
+        "t": "Yo le paso las cotizaciones de gestores y transportadores."
+      }
+    ]
+  },
+  "tareas": [
+    {
+      "id": "T1",
+      "t": "Visitar el proyecto con topografía y estudio de suelos",
+      "donde": "campo",
+      "quien": "Ingeniera de suelos",
+      "tuya": false,
+      "ob": null
+    },
+    {
+      "id": "T9",
+      "t": "Decidir qué hacer con el hallazgo",
+      "donde": "oficina",
+      "quien": "Tú",
+      "tuya": true,
+      "ob": "OB-PELIGROSOS",
+      "momento": "M7",
+      "solo": "hallazgo"
+    },
+    {
+      "id": "T2",
+      "t": "Clasificar el generador",
+      "donde": "oficina",
+      "quien": "Tú y la directora",
+      "tuya": true,
+      "ob": "OB-CLASIFICAR",
+      "momento": "M1"
+    },
+    {
+      "id": "T3",
+      "t": "Proyectar los RCD en toneladas",
+      "donde": "oficina",
+      "quien": "Tú",
+      "tuya": true,
+      "ob": "OB-PROYECCION",
+      "momento": "M2"
+    },
+    {
+      "id": "T4",
+      "t": "Ubicar los puntos de almacenamiento en el plano",
+      "donde": "oficina",
+      "quien": "Tú con el arquitecto",
+      "tuya": true,
+      "ob": "OB-ALMACEN",
+      "momento": "M3"
+    },
+    {
+      "id": "T5",
+      "t": "Escoger y verificar gestores y transportadores",
+      "donde": "oficina",
+      "quien": "Tú y compras",
+      "tuya": true,
+      "ob": "OB-GESTORES",
+      "momento": "M4"
+    },
+    {
+      "id": "T10",
+      "t": "Supervisar la limpieza del terreno",
+      "donde": "campo",
+      "quien": "Tú, SST y el gestor",
+      "tuya": true,
+      "ob": "OB-PELIGROSOS",
+      "momento": "M8",
+      "solo": "hallazgo"
+    },
+    {
+      "id": "T7",
+      "t": "Comprar material de RCD valorizado",
+      "donde": "oficina",
+      "quien": "Directora y compras",
+      "tuya": true,
+      "ob": "OB-CIRCULAR",
+      "momento": "M6",
+      "solo": "bogota"
+    },
+    {
+      "id": "T6",
+      "t": "Armar, firmar y radicar el programa",
+      "donde": "oficina",
+      "quien": "Tú lo armas, la directora lo firma",
+      "tuya": true,
+      "ob": "OB-PROGRAMA",
+      "momento": "M5"
+    },
+    {
+      "id": "T8",
+      "t": "Licencia de construcción y ventas",
+      "donde": "oficina",
+      "quien": "Directora",
+      "tuya": false,
+      "ob": null
+    }
+  ],
+  "momentos": {
+    "M7": {
+      "titulo": "Lo que encontró el estudio de suelos",
+      "ob": "OB-PELIGROSOS",
+      "enterrados": {
+        "situacion": "En el sondeo 2, a 1,5 m, salió relleno con pedazos de ladrillo, plástico y una llanta. Parece un botadero viejo.",
+        "pregunta": "¿Qué haces con ese hallazgo?",
+        "opciones": [
+          {
+            "t": "Caracterizar el relleno, sumarlo a la proyección y planear su retiro con separación antes de empezar la obra",
+            "ok": true
+          },
+          {
+            "t": "Nada: no lo generó esta obra, no es problema del proyecto",
+            "ok": false,
+            "x": "Ya es responsabilidad del proyecto: va a salir cuando se excave y tiene que tener destino."
+          },
+          {
+            "t": "Dejarlo enterrado y construir encima",
+            "ok": false,
+            "x": "Un relleno con basura no sirve de apoyo y además es un residuo que hay que gestionar."
+          }
+        ],
+        "por_que": "No lo generó esta obra, pero ahora es responsabilidad del proyecto: se caracteriza, entra a la proyección y se planea su retiro con separación."
+      },
+      "contaminado": {
+        "situacion": "En el sondeo 3 la muestra salió oscura y huele a combustible. El terreno del proyecto fue taller hace años.",
+        "pregunta": "¿Qué haces con esa tierra?",
+        "opciones": [
+          {
+            "t": "Avisar a {autoridad}, delimitar la zona y planear su manejo como residuo peligroso con un gestor con licencia, antes de excavar",
+            "ok": true
+          },
+          {
+            "t": "Mezclarla con la tierra limpia para que se diluya",
+            "ok": false,
+            "x": "Mezclar está prohibido: vuelve peligrosa toda la tierra."
+          },
+          {
+            "t": "Mandarla con el escombro a la planta de pétreos",
+            "ok": false,
+            "x": "La planta de pétreos no recibe peligrosos y la carga sería ilegal."
+          }
+        ],
+        "por_que": "La tierra con hidrocarburos se maneja como residuo peligroso: se avisa a la autoridad y se entrega solo a un gestor con licencia."
+      }
+    },
+    "M1": {
+      "titulo": "¿Qué tipo de generador es la obra?",
+      "ob": "OB-CLASIFICAR",
+      "situacion": "La ficha del proyecto dice el área construida y que la licencia de construcción está en trámite.",
+      "pregunta": "¿Qué tipo de generador es?",
+      "opciones": [
+        {
+          "t": "Gran generador",
+          "ok": true
+        },
+        {
+          "t": "Pequeño generador",
+          "ok": false,
+          "x": "El área construida pasa de 2.000 m² y tiene licencia: es gran generador."
+        },
+        {
+          "t": "No es generador: todavía no hay obra",
+          "ok": false,
+          "x": "La clasificación se hace antes de empezar, con el área que se va a construir."
+        }
+      ],
+      "por_que": "Con licencia y 2.000 m² o más construidos es gran generador. Eso define qué obligaciones entran a la carpeta."
+    },
+    "M2": {
+      "titulo": "Proyección de RCD en toneladas",
+      "ob": "OB-PROYECCION",
+      "situacion": "Presupuesto ya tiene las cantidades de obra y el desperdicio esperado de cada material, en metros cúbicos. Falta pasarlos a toneladas.",
+      "pregunta": "Escoge la densidad de cada material para pasar de m³ a toneladas.",
+      "filas": [
+        {
+          "id": "concreto",
+          "n": "Concreto y morteros",
+          "tipo": "Pétreos",
+          "m3": 182,
+          "opciones": [
+            2.3,
+            0.6,
+            7.85
+          ],
+          "ok": 2.3
+        },
+        {
+          "id": "mamposteria",
+          "n": "Ladrillo y bloque",
+          "tipo": "Pétreos",
+          "m3": 96,
+          "opciones": [
+            1.8,
+            7.85,
+            0.5
+          ],
+          "ok": 1.8
+        },
+        {
+          "id": "madera",
+          "n": "Madera de formaleta",
+          "tipo": "No pétreos",
+          "m3": 64,
+          "opciones": [
+            2.3,
+            0.6,
+            1.8
+          ],
+          "ok": 0.6
+        },
+        {
+          "id": "acero",
+          "n": "Acero (despuntes)",
+          "tipo": "No pétreos",
+          "m3": 3.1,
+          "opciones": [
+            0.6,
+            7.85,
+            2.3
+          ],
+          "ok": 7.85
+        }
+      ],
+      "nota_valores": "Cantidades y densidades de ejemplo, por validar con Maat.",
+      "por_que": "Sin báscula, la proyección se hace con las densidades de la NSR-10. En el cierre se compara con lo que realmente salió."
+    },
+    "M3": {
+      "titulo": "Puntos de almacenamiento en el plano",
+      "ob": "OB-ALMACEN",
+      "situacion": "El arquitecto dejó la implantación sobre la mesa: torre, acceso de volquetas, lavado de llantas, campamento, portería, acopio de materiales y el árbol que se conserva.",
+      "pregunta": "Arrastra cada punto a su sitio. Toca dos veces para girarlo: el lado abierto (la raya blanca) es por donde se descarga.",
+      "reglas": {
+        "dentro": "Tiene que quedar dentro del proyecto, sin tocar el cerramiento.",
+        "choque": "Se monta sobre {que}. Muévelo a una zona libre.",
+        "verde": "Queda sobre la zona verde del árbol que se conserva.",
+        "petreos_via": "Pétreos va pegado al acceso: la volqueta carga sin entrar a la obra.",
+        "cerca_via": "Queda muy lejos del acceso: el camión del gestor no llega.",
+        "peligrosos_frente": "Peligrosos va lejos del frente: en la calle están los sumideros.",
+        "peligrosos_verde": "Peligrosos va lejos de la zona verde.",
+        "frente": "El lado abierto queda contra {que}: deja libre el frente para poder descargar."
+      },
+      "por_que": "Cerca del acceso de la volqueta, separados por tipo, con señalización y drenaje, y lejos de zonas verdes y sumideros. Esos puntos se construyen en Preliminares, antes de que salga el primer residuo."
+    },
+    "M4": {
+      "titulo": "Gestores y transportadores",
+      "ob": "OB-GESTORES",
+      "situacion": "Compras trajo tres cotizaciones para los pétreos y dos de transporte. Antes de escoger, verifícalos en {verificar}.",
+      "gestores": [
+        {
+          "id": "A",
+          "n": "Gestor A",
+          "que": "Planta de aprovechamiento de pétreos",
+          "precio": "$ 38.000 por m³",
+          "autorizado": true,
+          "aprovecha": true
+        },
+        {
+          "id": "B",
+          "n": "Gestor B",
+          "que": "Planta de aprovechamiento de pétreos",
+          "precio": "$ 24.000 por m³",
+          "autorizado": false,
+          "aprovecha": true,
+          "motivo": "No aparece en {verificar}."
+        },
+        {
+          "id": "C",
+          "n": "Gestor C",
+          "que": "Sitio de disposición final autorizado",
+          "precio": "$ 31.000 por m³",
+          "autorizado": true,
+          "aprovecha": false
+        }
+      ],
+      "transportes": [
+        {
+          "id": "T1",
+          "n": "Transportador 1",
+          "que": "Volquetas con carpa",
+          "pin": true
+        },
+        {
+          "id": "T2",
+          "n": "Transportador 2",
+          "que": "Volquetas, más baratas",
+          "pin": false
+        }
+      ],
+      "x_B": "El Gestor B es el más barato, pero no está autorizado. Lo que le entregues no tiene constancia válida y la obra responde ante la autoridad.",
+      "x_C": "El Gestor C está autorizado, pero es disposición final: lo que va allá no cuenta para la meta de aprovechamiento.",
+      "x_T2": "El Transportador 2 no tiene PIN-TRANS. En Bogotá no puede recoger en la obra.",
+      "por_que": "Solo se entrega a gestores autorizados, y para cumplir la meta se escoge el que aprovecha. Los que escojas son los que llegan en las etapas siguientes."
+    },
+    "M6": {
+      "titulo": "Material de RCD valorizado",
+      "ob": "OB-CIRCULAR",
+      "situacion": "Compras cotiza el material para rellenos, bases y adoquines del urbanismo.",
+      "pregunta": "¿A quién le compras?",
+      "opciones": [
+        {
+          "t": "Agregado reciclado de un proveedor con PIN-PROV, pidiendo la constancia del Anexo 6",
+          "ok": true
+        },
+        {
+          "t": "Agregado de cantera, porque siempre se ha hecho así",
+          "ok": false,
+          "x": "No suma a la meta de circularidad que pide Bogotá."
+        },
+        {
+          "t": "Agregado reciclado sin constancia, porque es más barato",
+          "ok": false,
+          "x": "Sin la constancia del Anexo 6 no se puede demostrar ante la SDA."
+        }
+      ],
+      "por_que": "Bogotá exige que un porcentaje del material de la obra venga de RCD valorizado, demostrado con la constancia del proveedor."
+    },
+    "M5": {
+      "titulo": "Programa de Manejo Ambiental de RCD",
+      "ob": "OB-PROGRAMA",
+      "situacion": "Ya tienes casi todo para el programa. Revisa qué secciones faltan, completa las que quedan y llévalo a firma.",
+      "secciones": {
+        "datos": {
+          "n": "Datos del proyecto y del generador",
+          "de": "M1"
+        },
+        "prevencion": {
+          "n": "Medidas de prevención",
+          "pregunta": "Escoge dos medidas que reducen el residuo desde el diseño.",
+          "opciones": [
+            {
+              "t": "Pedir materiales cortados a la medida y prefabricados",
+              "ok": true
+            },
+            {
+              "t": "Formaleta metálica que se reutiliza muchas veces",
+              "ok": true
+            },
+            {
+              "t": "Comprar 20 % de más para que no falte",
+              "ok": false
+            },
+            {
+              "t": "Botar el sobrante en el predio vecino",
+              "ok": false
+            }
+          ]
+        },
+        "proyeccion": {
+          "n": "Proyección de RCD en toneladas",
+          "de": "M2"
+        },
+        "demolicion": {
+          "n": "Demolición selectiva",
+          "pregunta": "¿Aplica en esta obra?"
+        },
+        "almacenamiento": {
+          "n": "Almacenamiento en la obra",
+          "de": "M3"
+        },
+        "aprovechamiento": {
+          "n": "Aprovechamiento previsto",
+          "pregunta": "¿Qué se piensa aprovechar dentro de la obra?",
+          "opciones": [
+            {
+              "t": "La tierra limpia de la excavación en rellenos de la misma obra",
+              "ok": true
+            },
+            {
+              "t": "Nada: todo se lleva afuera",
+              "ok": false
+            }
+          ]
+        },
+        "gestores": {
+          "n": "Gestores y transportadores",
+          "de": "M4"
+        }
+      },
+      "fecha_pregunta": "La obra empieza el {inicio}. El programa se presenta {plazo} antes. ¿Hasta qué día puedes radicarlo?",
+      "por_que": "Se presenta {plazo} antes de iniciar. En la norma nacional los días son calendario; en Bogotá, hábiles: ahí el plazo es más largo de lo que parece."
+    },
+    "M8": {
+      "titulo": "Limpieza del terreno",
+      "ob": "OB-PELIGROSOS",
+      "enterrados": {
+        "situacion": "La retro sacó el relleno: escombro, una llanta y plástico. La volqueta del transportador ya está cargada y va a salir.",
+        "pregunta": "¿Cómo sale lo que se sacó del relleno?",
+        "opciones": [
+          {
+            "t": "Separado: el escombro en la volqueta hacia el gestor de pétreos verificado, con su documento de transporte; la llanta a un sistema de recolección de llantas usadas y el plástico a reciclaje",
+            "ok": true
+          },
+          {
+            "t": "Todo junto en la volqueta: es un solo viaje y sale más barato",
+            "ok": false,
+            "x": "Mezclado no se aprovecha, y la planta de pétreos no recibe llantas ni plástico: rechaza la carga."
+          },
+          {
+            "t": "Enterrarlo otra vez en una esquina del proyecto",
+            "ok": false,
+            "x": "Es disposición ilegal en el mismo proyecto: el problema sigue ahí y la obra responde."
+          }
+        ],
+        "por_que": "Cada material sale hacia quien lo puede aprovechar o disponer, con su soporte. Lo que no generó la obra igual queda en su carpeta."
+      },
+      "contaminado": {
+        "situacion": "La tierra con hidrocarburos ya está en bolsas grandes rotuladas. Llega el camión del gestor de residuos peligrosos.",
+        "pregunta": "¿Qué tiene que tener ese viaje para que salga?",
+        "opciones": [
+          {
+            "t": "Gestor con licencia ambiental, vehículo rotulado, manifiesto de carga y documento de transporte de mercancías peligrosas; después, el certificado de tratamiento o disposición",
+            "ok": true
+          },
+          {
+            "t": "La misma remisión de un viaje de escombros",
+            "ok": false,
+            "x": "Un residuo peligroso viaja con manifiesto y documentos de mercancías peligrosas, no con una remisión de escombros."
+          },
+          {
+            "t": "Nada especial: es tierra",
+            "ok": false,
+            "x": "Con hidrocarburos deja de ser tierra común: es residuo peligroso y la obra responde hasta su disposición final."
+          }
+        ],
+        "por_que": "El generador responde por el residuo peligroso hasta su disposición final: gestor con licencia, transporte con documentos y certificado de vuelta. Después, una muestra confirma que el suelo quedó limpio."
+      }
+    }
+  },
+  "escalones": {
+    "1": "",
+    "2": "Tienes pendiente: {tarea}. Toca la tarjeta que está brillando.",
+    "3": "Mira lo que pasaría si no se hace.",
+    "4": "Hagámoslo en equipo. Te muestro cada paso."
+  },
+  "avances": {
+    "M1": "Sin clasificar el generador, nadie sabe qué obligaciones aplican: el programa no se puede armar.",
+    "M2": "Sin proyección, los puntos de almacenamiento quedan pequeños y en plena obra se llenan.",
+    "M3": "Sin puntos de almacenamiento, el primer recorte de la obra queda tirado donde cae. Así se ve una obra sin punto limpio.",
+    "M4": "Sin gestores verificados, la primera volqueta sale sin destino legal.",
+    "M5": "Sin el programa radicado no hay {registro}, y la obra no puede empezar.",
+    "M6": "Sin compras de material valorizado, la obra no cumple la meta de circularidad de Bogotá.",
+    "M7": "Si el hallazgo no se planea, aparece en plena excavación y para la obra."
+  },
+  "entregables": [
+    {
+      "id": "ficha",
+      "n": "Ficha del generador",
+      "de": "M1"
+    },
+    {
+      "id": "proyeccion",
+      "n": "Proyección de RCD",
+      "de": "M2"
+    },
+    {
+      "id": "plano",
+      "n": "Plano con los puntos de almacenamiento",
+      "de": "M3"
+    },
+    {
+      "id": "gestores",
+      "n": "Gestores y transportadores verificados",
+      "de": "M4"
+    },
+    {
+      "id": "circular",
+      "n": "Compra de material valorizado (Anexo 6)",
+      "de": "M6",
+      "solo": "bogota"
+    },
+    {
+      "id": "programa",
+      "n": "{doc_programa}",
+      "de": "M5"
+    },
+    {
+      "id": "registro",
+      "n": "{registro} del proyecto",
+      "de": "M5"
+    },
+    {
+      "id": "hallazgo",
+      "n": "Informe del hallazgo y plan de retiro",
+      "de": "M7",
+      "solo": "hallazgo"
+    },
+    {
+      "id": "limpieza",
+      "n": "Soportes de la limpieza del terreno",
+      "de": "M8",
+      "solo": "hallazgo"
+    },
+    {
+      "id": "licencia",
+      "n": "Licencia de construcción",
+      "de": "T8"
+    }
+  ],
+  "cierre": {
+    "preguntas": [
+      "¿En tu obra quién hace la proyección de residuos y cuándo?",
+      "¿Has visto un gestor que no estaba autorizado? ¿Cómo se supo?",
+      "¿Dónde quedaría el punto limpio en tu obra actual?"
+    ]
+  }
+}

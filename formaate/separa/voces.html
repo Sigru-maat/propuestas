@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Voces de Maat · SepaR³a</title>
+<!-- Herramienta para revisar las 68 frases grabadas de Maat: se oyen una por una (a 1,2 como en el juego o a velocidad
+     normal) y cada una tiene su número, para decir cuál suena mal y regenerar solo esa. No es parte del juego. -->
+<style>
+:root{--bg:#0f171b;--card:#18242a;--ink:#eef3f1;--ink2:#a9b8b4;--verde:#7cc24a;--borde:rgba(255,255,255,.1)}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+header{position:sticky;top:0;z-index:2;background:var(--bg);padding:18px 24px 12px;border-bottom:1px solid var(--borde)}
+h1{margin:0 0 4px;font-size:22px}
+header p{margin:0 0 10px;color:var(--ink2)}
+.ctl{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+button,select,input{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--borde);border-radius:8px;padding:7px 12px;cursor:pointer}
+input{cursor:text;min-width:220px}
+button.pri{background:var(--verde);color:#0c1a06;border-color:transparent;font-weight:700}
+main{padding:12px 24px 40px;display:grid;gap:6px}
+.f{display:grid;grid-template-columns:42px 44px 1fr auto;gap:12px;align-items:center;background:var(--card);border:1px solid var(--borde);border-radius:10px;padding:8px 12px}
+.f.sonando{border-color:var(--verde);box-shadow:0 0 0 1px var(--verde)}
+.n{font:700 18px/1 ui-monospace,Menlo,monospace;color:var(--verde);text-align:right}
+.f button{width:40px;height:36px;padding:0}
+.t{white-space:normal}
+.o{font-size:12px;color:var(--ink2);text-align:right}
+</style>
+<meta name="formaate-version" content="ddf7733-202611300949">
+</head>
+<body>
+<header>
+  <h1>Voces de Maat · SepaR³a</h1>
+  <p>Oye cada frase. Si una no se entiende, dime su <b>número</b> y la regenero sola.</p>
+  <div class="ctl">
+    <button class="pri" id="todas">▶ Oír todas en orden</button>
+    <button id="parar">■ Parar</button>
+    <label>Velocidad <select id="vel"><option value="1.2" selected>1,2 (como en el juego)</option><option value="1">Normal</option></select></label>
+    <input id="buscar" placeholder="Buscar (por ejemplo: caneca)">
+  </div>
+</header>
+<main id="lista">Cargando…</main>
+<script>
+const $ = id => document.getElementById(id), audio = new Audio();
+audio.preservesPitch = audio.webkitPreservesPitch = true;
+let frases = [], enCola = false;
+function tocar(i) {
+  return new Promise(res => {
+    document.querySelectorAll('.f').forEach(x => x.classList.toggle('sonando', +x.dataset.i === i));
+    audio.src = `../audio/separa/${frases[i].archivo}.mp3`; audio.defaultPlaybackRate = audio.playbackRate = +$('vel').value;
+    audio.onended = () => res(); audio.onerror = () => res(); audio.play().catch(() => res());
+    document.querySelector(`.f[data-i="${i}"]`)?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+  });
+}
+function pintar() {
+  const q = $('buscar').value.trim().toLowerCase();
+  $('lista').innerHTML = frases.map((f, i) => (!q || f.texto.toLowerCase().includes(q)) ? `<div class="f" data-i="${i}"><span class="n">${i + 1}</span><button title="Oír">▶</button><span class="t">${f.texto.replace(/</g, '&lt;')}</span><span class="o">${f.origen}</span></div>` : '').join('');
+  document.querySelectorAll('.f button').forEach(b => b.onclick = () => { enCola = false; tocar(+b.parentNode.dataset.i); });
+}
+$('buscar').oninput = pintar;
+$('parar').onclick = () => { enCola = false; audio.pause(); };
+$('todas').onclick = async () => { enCola = true; for (let i = 0; i < frases.length && enCola; i++) { await tocar(i); await new Promise(r => setTimeout(r, 450)); } enCola = false; };
+Promise.all([fetch('../audio/separa/indice.json?v=ddf7733-202611300949').then(r => r.json()), fetch('../voz/frases-separa.json?v=ddf7733-202611300949').then(r => r.ok ? r.json() : []).catch(() => [])]).then(([idx, orden]) => {
+  // en el orden de voz/frases-separa.json (el mismo de generar_sim.py --solo), para que el número sirva para regenerarla
+  const lista = orden.length ? orden.map(f => f.t) : Object.keys(idx);
+  frases = lista.filter(t => idx[t]).map(t => ({ texto: t, archivo: idx[t].archivo, origen: idx[t].origen || '' }));
+  pintar();
+}).catch(() => { $('lista').textContent = 'No se pudieron leer las voces (audio/separa/indice.json).'; });
+</script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sonidos del simulador</title>
+<style>
+  :root { --fondo: #f4f2ec; --tarjeta: #fff; --texto: #1f2a1c; --suave: #66705f; --borde: #d9d6cc; --acento: #4f8a2c; }
+  @media (prefers-color-scheme: dark) { :root { --fondo: #171a16; --tarjeta: #22261f; --texto: #e8ebe2; --suave: #9aa391; --borde: #3a4035; --acento: #8cc65a; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 24px 16px 48px; background: var(--fondo); color: var(--texto); font: 15px/1.45 system-ui, -apple-system, Segoe UI, sans-serif; }
+  main { max-width: 860px; margin: 0 auto; }
+  h1 { font-size: 22px; margin: 0 0 4px; } p.sub { color: var(--suave); margin: 0 0 20px; }
+  section { background: var(--tarjeta); border: 1px solid var(--borde); border-radius: 12px; padding: 14px 16px; margin-bottom: 14px; }
+  h2 { font-size: 15px; margin: 0 0 10px; }
+  .fila { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  button { font: inherit; padding: 7px 12px; border-radius: 8px; border: 1px solid var(--borde); background: var(--fondo); color: var(--texto); cursor: pointer; }
+  button:hover { border-color: var(--acento); } button.on { background: var(--acento); color: #fff; border-color: var(--acento); }
+  label { display: inline-flex; gap: 6px; align-items: center; color: var(--suave); }
+  input[type=range] { width: 160px; accent-color: var(--acento); }
+  select { font: inherit; padding: 6px; border-radius: 8px; border: 1px solid var(--borde); background: var(--fondo); color: var(--texto); }
+  pre { margin: 0; font-size: 12px; color: var(--suave); white-space: pre-wrap; }
+</style>
+<meta name="formaate-version" content="ddf7733-202611300949">
+</head>
+<body>
+<main>
+  <h1>Sonidos del simulador</h1>
+  <p class="sub">Todo se genera en el navegador (Web Audio y las voces del sistema), sin archivos. Toca cualquier botón para encender el audio.</p>
+
+  <section><h2>Efectos</h2><div class="fila" id="efectos"></div>
+    <div class="fila" style="margin-top:10px"><label>Posición x <input type="range" id="px" min="-40" max="40" value="0"></label><span class="sub" id="pxv">centro</span></div></section>
+
+  <section><h2>Ambiente</h2><div class="fila" id="amb"></div>
+    <p class="sub" style="margin:10px 0 0">Oficina: interior con aire acondicionado, teclados, mouse, hojas, esfero, reloj y un teléfono lejano, en un cuarto pequeño. Obra: exterior con viento, ciudad, carros y motos que pasan, pájaros y obras vecinas lejanas. Pasa de una a otra para oír el cambio (~1 s).</p></section>
+
+  <section><h2>Motor de un vehículo</h2>
+    <div class="fila">
+      <select id="tipo"><option>camioneta</option><option>volqueta</option><option value="estacas">camión (estacas)</option><option>grua</option><option>retro</option><option>perforadora</option></select>
+      <button id="mOn">Encender</button>
+      <label>Velocidad <input type="range" id="vel" min="0" max="8" step=".1" value="0"></label>
+      <label><input type="checkbox" id="rev"> Reversa</label>
+      <label><input type="checkbox" id="trab"> Trabajando</label>
+    </div></section>
+
+  <section><h2>Murmullo en «simlish» (voces del sistema)</h2>
+    <div class="fila" id="voces"></div>
+    <div class="fila" style="margin-top:8px"><button id="conv">Conversación (mujer, hombre, sin género)</button><button id="callar">Callar</button></div>
+    <pre id="vozInfo" style="margin-top:10px">Toca una persona para oírla.</pre>
+    <pre id="vocesLista" style="margin-top:6px"></pre></section>
+
+  <section><h2>Volumen</h2><div class="fila" id="vols"></div>
+    <div class="fila" style="margin-top:8px"><button id="mudo">Silenciar todo</button></div></section>
+
+  <section><h2>Diagnóstico</h2><pre id="diag">—</pre></section>
+</main>
+<script type="importmap">{"imports": {"../maatilda.js": "../maatilda.js?v=ddf7733-202611300949", "../comun/perfil.js": "../comun/perfil.js?v=ddf7733-202611300949", "../comun/three/examples/jsm/environments/RoomEnvironment.js": "../comun/three/examples/jsm/environments/RoomEnvironment.js?v=ddf7733-202611300949", "../comun/three/examples/jsm/utils/BufferGeometryUtils.js": "../comun/three/examples/jsm/utils/BufferGeometryUtils.js?v=ddf7733-202611300949", "../comun/three/examples/jsm/math/SimplexNoise.js": "../comun/three/examples/jsm/math/SimplexNoise.js?v=ddf7733-202611300949", "../comun/three/examples/jsm/postprocessing/GTAOPass.js": "../comun/three/examples/jsm/postprocessing/GTAOPass.js?v=ddf7733-202611300949", "../comun/three/examples/jsm/postprocessing/Pass.js": "../comun/three/examples/jsm/postprocessing/Pass.js?v=ddf7733-202611300949", "../comun/three/examples/jsm/postprocessing/UnrealBloomPass.js": "../comun/three/examples/jsm/postprocessing/UnrealBloomPass.js?v=ddf7733-202611300949", "../comun/three/examples/jsm/postprocessing/MaskPass.js": "../comun/three/examples/jsm/postprocessing/MaskPass.js?v=ddf7733-202611300949", "../comun/three/examples/jsm/postprocessing/EffectComposer.js": "../comun/three/examples/jsm/postprocessing/EffectComposer.js?v=ddf7733-202611300949", "../comun/three/examples/jsm/postprocessing/ShaderPass.js": "../comun/three/examples/jsm/postprocessing/ShaderPass.js?v=ddf7733-202611300949", "../comun/three/examples/jsm/postprocessing/OutputPass.js": "../comun/three/examples/jsm/postprocessing/OutputPass.js?v=ddf7733-202611300949", "../comun/three/examples/jsm/postprocessing/RenderPass.js": "../comun/three/examples/jsm/postprocessing/RenderPass.js?v=ddf7733-202611300949", "../comun/three/examples/jsm/geometries/RoundedBoxGeometry.js": "../comun/three/examples/jsm/geometries/RoundedBoxGeometry.js?v=ddf7733-202611300949", "../comun/three/examples/jsm/geometries/DecalGeometry.js": "../comun/three/examples/jsm/geometries/DecalGeometry.js?v=ddf7733-202611300949", "../comun/three/examples/jsm/shaders/GTAOShader.js": "../comun/three/examples/jsm/shaders/GTAOShader.js?v=ddf7733-202611300949", "../comun/three/examples/jsm/shaders/PoissonDenoiseShader.js": "../comun/three/examples/jsm/shaders/PoissonDenoiseShader.js?v=ddf7733-202611300949", "../comun/three/examples/jsm/shaders/OutputShader.js": "../comun/three/examples/jsm/shaders/OutputShader.js?v=ddf7733-202611300949", "../comun/three/examples/jsm/shaders/CopyShader.js": "../comun/three/examples/jsm/shaders/CopyShader.js?v=ddf7733-202611300949", "../comun/three/examples/jsm/shaders/LuminosityHighPassShader.js": "../comun/three/examples/jsm/shaders/LuminosityHighPassShader.js?v=ddf7733-202611300949", "../comun/three/examples/jsm/loaders/GLTFLoader.js": "../comun/three/examples/jsm/loaders/GLTFLoader.js?v=ddf7733-202611300949", "../comun/three/build/three.module.js": "../comun/three/build/three.module.js?v=ddf7733-202611300949", "./js/sonido.js": "./js/sonido.js?v=ddf7733-202611300949", "./js/ui.js": "./js/ui.js?v=ddf7733-202611300949", "./js/e00.js": "./js/e00.js?v=ddf7733-202611300949", "./js/mundo.js": "./js/mundo.js?v=ddf7733-202611300949", "./js/e01.js": "./js/e01.js?v=ddf7733-202611300949", "./js/oficina.js": "./js/oficina.js?v=ddf7733-202611300949", "./js/docs.js": "./js/docs.js?v=ddf7733-202611300949", "./js/personas.js": "./js/personas.js?v=ddf7733-202611300949", "./js/vehiculos.js": "./js/vehiculos.js?v=ddf7733-202611300949", "./js/sim.js": "./js/sim.js?v=ddf7733-202611300949", "./js/geo.js": "./js/geo.js?v=ddf7733-202611300949", "./js/tex.js": "./js/tex.js?v=ddf7733-202611300949", "./js/motor.js": "./js/motor.js?v=ddf7733-202611300949", "./js/main.js": "./js/main.js?v=ddf7733-202611300949", "./js/momentos.js": "./js/momentos.js?v=ddf7733-202611300949", "./js/trazado.js": "./js/trazado.js?v=ddf7733-202611300949", "./js/fotos.js": "./js/fotos.js?v=ddf7733-202611300949", "./js/prueba-auto.js": "./js/prueba-auto.js?v=ddf7733-202611300949", "./js/etapa.js": "./js/etapa.js?v=ddf7733-202611300949", "./js/cielo.js": "./js/cielo.js?v=ddf7733-202611300949", "./js/estado.js": "./js/estado.js?v=ddf7733-202611300949", "./js/obra.js": "./js/obra.js?v=ddf7733-202611300949", "../separa/js/sonido.js": "../separa/js/sonido.js?v=ddf7733-202611300949", "../separa/js/juego.js": "../separa/js/juego.js?v=ddf7733-202611300949", "../separa/js/gente.js": "../separa/js/gente.js?v=ddf7733-202611300949", "../separa/js/prueba-auto.js": "../separa/js/prueba-auto.js?v=ddf7733-202611300949", "../separa/js/residuos3d.js": "../separa/js/residuos3d.js?v=ddf7733-202611300949", "../separa/js/3d/geo.js": "../separa/js/3d/geo.js?v=ddf7733-202611300949", "../separa/js/3d/edificio-armar.js": "../separa/js/3d/edificio-armar.js?v=ddf7733-202611300949", "../separa/js/3d/tex.js": "../separa/js/3d/tex.js?v=ddf7733-202611300949", "../separa/js/3d/motor.js": "../separa/js/3d/motor.js?v=ddf7733-202611300949", "../separa/js/3d/cielo.js": "../separa/js/3d/cielo.js?v=ddf7733-202611300949", "../separa/js/res/hogar.js": "../separa/js/res/hogar.js?v=ddf7733-202611300949", "../separa/js/res/oficina.js": "../separa/js/res/oficina.js?v=ddf7733-202611300949", "../separa/js/res/casa.js": "../separa/js/res/casa.js?v=ddf7733-202611300949", "../separa/js/res/punto.js": "../separa/js/res/punto.js?v=ddf7733-202611300949", "../separa/js/amb/cafeteria.js": "../separa/js/amb/cafeteria.js?v=ddf7733-202611300949", "../separa/js/amb/oficina.js": "../separa/js/amb/oficina.js?v=ddf7733-202611300949", "../separa/js/amb/lavaplatos.js": "../separa/js/amb/lavaplatos.js?v=ddf7733-202611300949", "../separa/js/amb/edificio.js": "../separa/js/amb/edificio.js?v=ddf7733-202611300949", "../separa/js/amb/logo.js": "../separa/js/amb/logo.js?v=ddf7733-202611300949", "../separa/js/amb/casa.js": "../separa/js/amb/casa.js?v=ddf7733-202611300949"}}</script>
+<script type="module">
+import * as S from './js/sonido.js';
+const $ = id => document.getElementById(id);
+const NOMBRES = { clic: 'Clic', hover: 'Pasar por encima', tarea: 'Tarea cumplida', entregable: 'Entregable a la carpeta', alerta: 'Alerta de hallazgo', correcto: 'Decisión correcta', error: 'Decisión con error',
+  martillo: 'Martillo', pala: 'Pala', excavar: 'Retro excavando', escombro: 'Escombro en la tolva', residuo: 'Residuo al punto', saco: 'Bulto o saco', carga: 'Carga de la grúa', puerta: 'Puerta', papel: 'Papel', reversa: 'Pito de reversa', arranque: 'Arranque de motor' };
+for (const n of S.EFECTOS) { const b = document.createElement('button'); b.textContent = NOMBRES[n] || n;
+  b.onclick = () => S.sfx(n, $('px').value != 0 ? { x: +$('px').value, z: 0 } : {}); if (n === 'hover') b.onmouseenter = () => S.sfx('hover'); $('efectos').append(b); }
+$('px').oninput = () => $('pxv').textContent = $('px').value == 0 ? 'centro' : ($('px').value < 0 ? 'izquierda ' : 'derecha ') + Math.abs($('px').value) + ' m';
+for (const [k, t] of [['oficina', 'Oficina'], ['obra', 'Obra'], ['lobby', 'Música del lobby'], ['cierre', 'Remate de cierre'], [null, 'Sin fondo']]) {
+  const b = document.createElement('button'); b.textContent = t; b.onclick = () => { S.ambiente(k); if (k !== 'cierre') document.querySelectorAll('#amb button').forEach(x => x.classList.toggle('on', x === b && k)); }; $('amb').append(b); }
+// vehículo de mentiras: lo que motor() lee de un vehículo real
+let V = null, n = 0;
+function paso() { if (!V) return; const v = +$('vel').value * ($('rev').checked ? -1 : 1); V.tipo = $('tipo').value; V.vel = Math.abs(v); V._din.a = (v - V._din.v) * 4; V._din.v += (v - V._din.v) * .1;
+  V._trabajo = $('trab').checked ? .9 : 0; S.motor(V); requestAnimationFrame(paso); }
+$('mOn').onclick = () => { if (V) { V.raiz.parent = null; S.motor(V); V = null; $('mOn').textContent = 'Encender'; $('mOn').classList.remove('on'); return; }
+  V = { id: ++n, tipo: $('tipo').value, x: 0, z: 0, vel: 0, raiz: { parent: {} }, _din: { v: 0, a: 0 } }; $('mOn').textContent = 'Apagar'; $('mOn').classList.add('on'); requestAnimationFrame(paso); };
+$('tipo').onchange = () => { if (V) { $('mOn').click(); $('mOn').click(); } };
+const FRASES = ['Listo, lo paso a la implantación.', '¿Ya llegó el camión con el bloque?', '¡Salió una llanta! Esa no va en la volqueta.', 'Con overol, guantes y careta: esto es residuo peligroso.', '¿Cuántos metros cúbicos salen?', '¡Qué bien, quedó a tiempo!'];
+// personas de mentiras: lo que murmullo() lee de una persona real (id, género y nombre)
+const GENTE = [['mujer', 'Luz', 3], ['mujer', 'Directora', 8], ['mujer', 'Sandra', 14], ['mujer', 'Suelos', 27],
+  ['hombre', 'Wilson', 5], ['hombre', 'Arquitecto', 12], ['hombre', 'Compras', 19], ['hombre', 'Operario', 31],
+  ['neutro', 'Sin género A', 21], ['neutro', 'Sin género B', 40]];
+const hablar = (p, t) => { S.murmullo(p, t); const v = S.vozDe(p, t); $('vozInfo').textContent = `${p.n} (${v.genero}) → ${v.voz || 'sin voz en español: silencio'} · tono ${v.pitch} · ritmo ${v.rate}${v.corrido ? ' · voz del otro género con el tono corrido' : ''}\n«${t}» → ${S.diagnostico().hablando || '(sin hablar: audio apagado, silencio o volumen de voces en 0)'}`; };
+for (const [g, nom, id] of GENTE) {
+  const b = document.createElement('button'); b.textContent = (g === 'mujer' ? '♀ ' : g === 'hombre' ? '♂ ' : '· ') + nom; let i = id % FRASES.length;
+  const p = { id, genero: g, n: nom };
+  b.onclick = () => hablar(p, FRASES[i++ % FRASES.length]); $('voces').append(b); }
+let conv = null;
+$('conv').onclick = () => { clearTimeout(conv); const orden = [0, 4, 8, 1, 5]; let k = 0;
+  const paso = () => { if (k >= orden.length) return; const [g, n, id] = GENTE[orden[k]]; hablar({ id, genero: g, n }, FRASES[(k + id) % FRASES.length]); k++; conv = setTimeout(paso, 2600); }; paso(); };
+$('callar').onclick = () => { clearTimeout(conv); speechSynthesis?.cancel(); };
+const pintarVoces = () => { const v = S.vocesSimlish(); $('vocesLista').textContent = `Voces en español: ${v.es}\nMujer: ${v.mujer.join(', ') || '—'}\nHombre: ${v.hombre.join(', ') || '—'}`; };
+pintarVoces(); speechSynthesis?.addEventListener?.('voiceschanged', () => setTimeout(pintarVoces, 50));
+for (const [c, t] of [['musica', 'Música'], ['efectos', 'Efectos'], ['voces', 'Voces']]) {
+  const l = document.createElement('label'); l.innerHTML = `${t} <input type="range" min="0" max="1" step=".05" value="${S.obtVolumen(c)}">`;
+  l.querySelector('input').oninput = e => S.volumen(c, +e.target.value); $('vols').append(l); }
+const pintarMudo = () => { $('mudo').textContent = S.estaSilenciado() ? 'Activar sonido' : 'Silenciar todo'; $('mudo').classList.toggle('on', S.estaSilenciado()); };
+$('mudo').onclick = () => { S.silencio(!S.estaSilenciado()); pintarMudo(); }; pintarMudo();
+setInterval(() => $('diag').textContent = JSON.stringify(S.diagnostico(), null, 1), 400);
+window.SON = S;
+</script>
+</body>
+</html>

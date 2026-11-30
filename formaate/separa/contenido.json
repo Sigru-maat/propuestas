@@ -1,0 +1,1565 @@
+{
+  "nota": "Contenido de SepaR³a (edificio de Maat: casa, oficina y cafetería). Se edita sin tocar el código. Canecas: blanco (aprovechables limpios y secos), negro (no aprovechables), verde (orgánicos aprovechables), especial (punto posconsumo o gestor). «w» es lo que dice Maat al responder (el porqué); «mas» es la línea de norma que se abre con «Saber más» (fuentes en NORMA.md). El id del residuo es el de su modelo 3D (js/res/). «prep»: lo que hay que hacer antes de la caneca (vaciar el cuncho, lavar los restos). «mat»: material, para el sonido al caer. «f»: qué tan seguido aparece (alta, media, baja). «zona»: bano si sale del baño. Sucio NO es negra: lo aprovechable sucio se lava y va a la blanca (decisión de Erik, 27 nov. 2026).",
+  "pisos": [
+    {
+      "id": "casa",
+      "n": 2,
+      "titulo": "Mañana en la casa",
+      "hora": "7:00 a. m.",
+      "e": "🏠",
+      "intro": "Empezamos el día en el apartamento de una pareja con su bebé y su perro: cocina, baño y sala.",
+      "residuos": [
+        "pet",
+        "lata",
+        "jugo",
+        "frasco",
+        "carton",
+        "banano",
+        "huevo",
+        "sobras",
+        "servilleta",
+        "papas",
+        "yogur",
+        "aceite",
+        "pilas",
+        "bombillo",
+        "medicamentos",
+        "popo",
+        "arena",
+        "latagato",
+        "labial",
+        "champu",
+        "jabon",
+        "juguetepilas",
+        "ropa",
+        "hojas",
+        "papelhig",
+        "rollo",
+        "juguete",
+        "juguetemetal",
+        "juguetemadera",
+        "kumis",
+        "condon",
+        "toalla",
+        "panal",
+        "gasa",
+        "curita",
+        "cepillo",
+        "jabonpedazo",
+        "cuchilla",
+        "detergente",
+        "bolsaplastica",
+        "granos",
+        "crema",
+        "tapas",
+        "vinipel",
+        "cajadomicilio",
+        "plegadiza",
+        "periodico",
+        "cuaderno",
+        "frascocafe",
+        "botellalicor",
+        "atun",
+        "aluminio",
+        "aerosol",
+        "icopor",
+        "icoporbloque",
+        "leche",
+        "cascaras",
+        "citricos",
+        "huesos",
+        "medias",
+        "zapatos",
+        "trapo",
+        "panitos",
+        "copitos",
+        "polvo",
+        "cargador",
+        "insecticida",
+        "pintura",
+        "bombilloled"
+      ],
+      "momentos": [
+        "m-bolsa",
+        "m-ropa",
+        "m-promo",
+        "m-frascos",
+        "m-reparar",
+        "m-granel",
+        "m-agua",
+        "m-menu"
+      ],
+      "consejo": [
+        "Compra solo lo necesario: evita las compras impulsivas.",
+        "Prefiere productos durables, reparables y de buena calidad: duran más y no se vuelven residuo pronto.",
+        "Elige marcas con menos empaque o con envases retornables.",
+        "Prioriza los productos locales: menos huella de transporte.",
+        "Desconfía de las promociones «lleve 3 y pague 2»: muchas veces terminan en sobreconsumo.",
+        "Compra a granel y lleva tus propios envases.",
+        "Usa bolsas reutilizables para el mercado y las frutas.",
+        "Evita productos con empaque innecesario o multicapa.",
+        "Elige presentaciones recargables (refill) para el jabón y el champú.",
+        "Reutiliza los frascos de vidrio para guardar granos y alimentos.",
+        "Dale segunda vida a las bolsas, cajas y empaques.",
+        "Repara la ropa, los electrodomésticos y los muebles antes de reemplazarlos.",
+        "Dona lo que todavía funciona: la ropa y los juguetes del bebé le sirven a otra familia.",
+        "Lava los envases, escúrrelos y sécalos antes de la bolsa blanca, y aplasta botellas y cajas para que ocupen menos.",
+        "No mezcles los reciclables con los orgánicos o los sanitarios: un solo residuo sucio daña toda la bolsa blanca."
+      ]
+    },
+    {
+      "id": "oficina",
+      "n": 1,
+      "titulo": "En la oficina",
+      "hora": "10:00 a. m.",
+      "e": "🖨️",
+      "intro": "Llegamos a la oficina. Papeles, la impresora, el tinto… y un recipiente para los cunchos junto al punto ecológico.",
+      "residuos": [
+        "papel",
+        "revista",
+        "sobre",
+        "toner",
+        "lapicero",
+        "vasocafe",
+        "mezclador",
+        "mouse",
+        "celular",
+        "tubo",
+        "factura",
+        "cuaderno",
+        "periodico",
+        "cajadomicilio",
+        "tapas",
+        "bolsaplastica",
+        "cargador",
+        "bombilloled",
+        "icoporbloque",
+        "plegadiza",
+        "polvo"
+      ],
+      "momentos": [
+        "m-imprimir",
+        "m-termo",
+        "m-correo",
+        "m-cartucho",
+        "m-cumple",
+        "m-equipo",
+        "m-sobres"
+      ],
+      "consejo": [
+        "Imprime solo lo necesario y a doble cara; lo demás, compártelo en digital.",
+        "Usa termo y taza propios en el puesto: cero vasos desechables.",
+        "Repara antes de reemplazar: un mouse o un cable a veces tiene arreglo.",
+        "Dona los equipos que todavía funcionan.",
+        "Reutiliza las hojas impresas por una cara como papel de notas, y las cajas y sobres para enviar documentos."
+      ]
+    },
+    {
+      "id": "cafeteria",
+      "n": 0,
+      "titulo": "Almuerzo en la cafetería",
+      "hora": "12:30 p. m.",
+      "e": "☕",
+      "intro": "Hora del almuerzo en la cafetería del edificio. Aquí se junta lo de todos: comida, café, empaques…",
+      "residuos": [
+        "borra",
+        "te",
+        "recipiente",
+        "colillas",
+        "microondas",
+        "servilleta",
+        "jugo",
+        "lata",
+        "pet",
+        "sobras",
+        "banano",
+        "leche",
+        "atun",
+        "icopor",
+        "aluminio",
+        "vinipel",
+        "tapas",
+        "cascaras",
+        "citricos",
+        "huesos",
+        "bolsaplastica",
+        "trapo",
+        "frascocafe"
+      ],
+      "momentos": [
+        "m-tinto",
+        "m-revolver",
+        "m-coca",
+        "m-pitillo",
+        "m-porcion",
+        "m-salsas",
+        "m-sobra",
+        "m-servilleta"
+      ],
+      "consejo": [
+        "Trae el almuerzo en un recipiente propio y usa cubiertos lavables.",
+        "Usa la azucarera y la cuchara en lugar de sobrecitos y mezcladores.",
+        "Pide solo lo que te vas a comer: lo que no se sirve, no se bota.",
+        "Lleva tu termo o tu botella reutilizable para el agua y el tinto.",
+        "Prefiere empaques compostables solo donde haya cómo gestionarlos."
+      ]
+    }
+  ],
+  "residuos": {
+    "pet": {
+      "n": "Botella plástica con un cuncho de gaseosa",
+      "b": "blanco",
+      "w": "Primero el cuncho fuera; vacía, aplastada y tapada, va a la blanca.",
+      "f": "alta",
+      "prep": [
+        "vaciar"
+      ],
+      "mat": "plastico"
+    },
+    "lata": {
+      "n": "Lata de gaseosa con un cuncho",
+      "b": "blanco",
+      "w": "Vacía el cuncho; la lata va a la blanca.",
+      "f": "alta",
+      "prep": [
+        "vaciar"
+      ],
+      "mat": "metal"
+    },
+    "jugo": {
+      "n": "Caja de jugo con un cuncho",
+      "b": "blanco",
+      "w": "Vacíala y aplánala: es multicapa y va a la blanca.",
+      "mas": "Res. 2184/2019, art. 4: la blanca es para plástico, vidrio, metales, multicapa, papel y cartón.",
+      "f": "alta",
+      "prep": [
+        "vaciar"
+      ],
+      "mat": "papel"
+    },
+    "frasco": {
+      "n": "Frasco de mermelada con restos",
+      "b": "blanco",
+      "w": "Un enjuague y el vidrio va a la blanca.",
+      "prep": [
+        "lavar"
+      ],
+      "mat": "vidrio"
+    },
+    "carton": {
+      "n": "Caja de cereal",
+      "b": "blanco",
+      "w": "Cartón limpio y seco: desármala y aplánala para que ocupe poco.",
+      "f": "alta",
+      "mat": "papel"
+    },
+    "banano": {
+      "n": "Cáscara de banano",
+      "b": "verde",
+      "w": "Orgánico aprovechable: sirve para compost.",
+      "mas": "En Bogotá, donde no hay ruta de orgánicos, la UAESP ha orientado ponerlos en la negra. Pregunta cómo funciona en tu edificio.",
+      "f": "alta",
+      "mat": "organico"
+    },
+    "huevo": {
+      "n": "Cáscaras de huevo",
+      "b": "verde",
+      "w": "Las cáscaras son orgánicas y se compostan muy bien.",
+      "mat": "organico"
+    },
+    "sobras": {
+      "n": "Sobras de comida",
+      "b": "verde",
+      "w": "Los restos de comida van a la verde. Sepáralos del plato o del recipiente.",
+      "mas": "Res. 2184/2019, art. 4: la verde es para residuos orgánicos aprovechables.",
+      "f": "alta",
+      "mat": "organico"
+    },
+    "servilleta": {
+      "n": "Servilleta usada con grasa",
+      "b": "negro",
+      "w": "Aunque es papel, la grasa la daña y contamina el reciclaje: va a la negra.",
+      "f": "alta",
+      "mat": "papel"
+    },
+    "papas": {
+      "n": "Paquete metalizado de papas",
+      "b": "negro",
+      "w": "Los empaques metalizados casi nunca se aprovechan: van a la negra.",
+      "mat": "plastico"
+    },
+    "yogur": {
+      "n": "Vaso de yogur con restos",
+      "b": "blanco",
+      "w": "Sucio no es negra: con un enjuague rápido y escurrido, el vaso va a la blanca.",
+      "f": "alta",
+      "prep": [
+        "lavar"
+      ],
+      "mat": "plastico"
+    },
+    "aceite": {
+      "n": "Aceite de cocina usado",
+      "b": "especial",
+      "w": "Frío, en una botella bien cerrada, a un punto de aceite usado. Nunca al lavaplatos.",
+      "mas": "Res. 316/2018, art. 13 a): prohibido verterlo al alcantarillado o al suelo.",
+      "f": "baja",
+      "mat": "peligroso"
+    },
+    "pilas": {
+      "n": "Pilas usadas",
+      "b": "especial",
+      "w": "Tienen metales tóxicos: al punto posconsumo, nunca a una bolsa.",
+      "mas": "Res. 851/2022: sistemas de recolección de pilas, bombillas y aparatos eléctricos.",
+      "f": "baja",
+      "mat": "peligroso"
+    },
+    "bombillo": {
+      "n": "Bombillo ahorrador fundido",
+      "b": "especial",
+      "w": "Tiene mercurio: entero y sin romperlo, al punto posconsumo.",
+      "mas": "Res. 851/2022 (reemplazó a la Res. 1511/2010).",
+      "f": "baja",
+      "mat": "peligroso"
+    },
+    "medicamentos": {
+      "n": "Medicamentos vencidos",
+      "b": "especial",
+      "w": "Van a los contenedores Punto Azul de droguerías, con su caja. Nunca al sanitario.",
+      "mas": "Res. 371/2009: las droguerías deben tener dónde depositarlos.",
+      "f": "baja",
+      "mat": "peligroso"
+    },
+    "papel": {
+      "n": "Hojas impresas",
+      "b": "blanco",
+      "w": "Papel limpio y seco: a la blanca. Antes, úsalas por el otro lado.",
+      "f": "alta",
+      "mat": "papel"
+    },
+    "revista": {
+      "n": "Revista vieja",
+      "b": "blanco",
+      "w": "Papel limpio y seco: se aprovecha.",
+      "mat": "papel"
+    },
+    "sobre": {
+      "n": "Sobre de manila",
+      "b": "blanco",
+      "w": "Es papel y se aprovecha. Si tiene ventanita plástica, igual va a la blanca.",
+      "mat": "papel"
+    },
+    "toner": {
+      "n": "Cartucho de tóner vacío",
+      "b": "especial",
+      "w": "Nunca a la bolsa: va al gestor autorizado o al programa de devolución del fabricante.",
+      "mas": "Las entidades públicas lo manejan como residuo peligroso: se entrega con certificado.",
+      "f": "baja",
+      "mat": "electronico"
+    },
+    "lapicero": {
+      "n": "Lapicero gastado",
+      "b": "negro",
+      "w": "Es pequeño y de materiales mezclados: no se aprovecha, va a la negra.",
+      "mat": "plastico"
+    },
+    "vasocafe": {
+      "n": "Vaso desechable de tinto, con restos",
+      "b": "negro",
+      "w": "El cuncho fuera primero. El vaso va a la negra por su capa plástica, no por estar sucio. Mejor una taza propia.",
+      "f": "alta",
+      "prep": [
+        "vaciar"
+      ],
+      "mat": "papel"
+    },
+    "mezclador": {
+      "n": "Mezclador plástico usado",
+      "b": "negro",
+      "w": "Pequeño y sucio, no se aprovecha. Y desde julio de 2024 ya no se pueden vender.",
+      "mas": "Ley 2232/2022: mezcladores y pitillos plásticos prohibidos desde julio de 2024.",
+      "mat": "plastico"
+    },
+    "mouse": {
+      "n": "Mouse dañado",
+      "b": "especial",
+      "w": "Es un aparato eléctrico (RAEE): a un punto de recolección o al comercializador.",
+      "mas": "Ley 1672/2013 y Decreto 284/2018: el comercializador recibe el aparato viejo sin costo.",
+      "f": "baja",
+      "mat": "electronico"
+    },
+    "celular": {
+      "n": "Celular viejo con la pantalla rota",
+      "b": "especial",
+      "w": "Es un aparato eléctrico (RAEE) con batería: a un punto de recolección, nunca a la bolsa.",
+      "mas": "Res. 851/2022 y Decreto 284/2018 (RAEE).",
+      "f": "baja",
+      "mat": "electronico"
+    },
+    "tubo": {
+      "n": "Tubo fluorescente fundido",
+      "b": "especial",
+      "w": "Tiene mercurio. Entero, sin romperlo, a mantenimiento o al punto posconsumo.",
+      "mas": "Res. 851/2022 incluye las bombillas en los sistemas de recolección.",
+      "f": "baja",
+      "mat": "peligroso"
+    },
+    "borra": {
+      "n": "Borra de café con su filtro",
+      "b": "verde",
+      "w": "La borra y el filtro de papel son orgánicos: compost. Es de lo que más sale en una cafetería.",
+      "f": "alta",
+      "mat": "organico"
+    },
+    "te": {
+      "n": "Bolsita de té usada",
+      "b": "verde",
+      "w": "El té y la bolsita de papel son orgánicos. Si la bolsita es de nailon, va a la negra.",
+      "mat": "organico"
+    },
+    "recipiente": {
+      "n": "Recipiente del almuerzo con restos",
+      "b": "blanco",
+      "w": "Los restos a la verde, un enjuague y seco: el recipiente va a la blanca.",
+      "f": "alta",
+      "prep": [
+        "lavar"
+      ],
+      "mat": "plastico"
+    },
+    "colillas": {
+      "n": "Colillas de cigarrillo",
+      "b": "negro",
+      "w": "No se aprovechan y contaminan: a la negra, apagadas. Nunca al piso ni al sifón.",
+      "mat": "papel"
+    },
+    "microondas": {
+      "n": "Horno microondas dañado",
+      "b": "especial",
+      "w": "Es un aparato eléctrico (RAEE): a un punto de recolección o se devuelve al comercializador.",
+      "mas": "Ley 1672/2013 y Decreto 284/2018.",
+      "f": "baja",
+      "mat": "electronico"
+    },
+    "popo": {
+      "n": "Popó del perro en su bolsita",
+      "b": "negro",
+      "w": "Va a la negra, bien anudado. Nunca a la verde: no sirve para el compost de la casa.",
+      "mat": "sanitario"
+    },
+    "arena": {
+      "n": "Arena usada del gato",
+      "b": "negro",
+      "w": "Va a la negra, en una bolsa cerrada. No se echa al sanitario ni a la verde.",
+      "mat": "sanitario"
+    },
+    "latagato": {
+      "n": "Lata vacía de comida para gato",
+      "b": "blanco",
+      "w": "Enjuágala rápido para quitar los restos: el metal limpio va a la blanca.",
+      "prep": [
+        "lavar"
+      ],
+      "mat": "metal"
+    },
+    "labial": {
+      "n": "Labial y polvos de maquillaje gastados",
+      "b": "negro",
+      "w": "Son envases pequeños de materiales mezclados y con producto: van a la negra.",
+      "zona": "bano",
+      "mat": "plastico"
+    },
+    "champu": {
+      "n": "Tarro de champú vacío",
+      "b": "blanco",
+      "w": "Plástico aprovechable: vacíalo, enjuágalo rápido y va a la blanca, con su tapa.",
+      "f": "alta",
+      "zona": "bano",
+      "mat": "plastico"
+    },
+    "jabon": {
+      "n": "Tarro de jabón líquido vacío",
+      "b": "blanco",
+      "w": "Plástico aprovechable. Antes, piensa en rellenarlo: es reutilizar.",
+      "zona": "bano",
+      "mat": "plastico"
+    },
+    "juguete": {
+      "n": "Juguete plástico",
+      "b": "blanco",
+      "w": "Plástico limpio y seco: va a la blanca. Si todavía sirve, mejor regalarlo: es reutilizar.",
+      "mat": "plastico"
+    },
+    "juguetepilas": {
+      "n": "Juguete electrónico dañado",
+      "b": "especial",
+      "w": "Tiene circuitos y pilas: es un aparato eléctrico (RAEE). Sácale las pilas y llévalo a un punto de recolección.",
+      "mas": "Res. 851/2022: sistemas de recolección de aparatos eléctricos y pilas.",
+      "f": "baja",
+      "mat": "electronico"
+    },
+    "ropa": {
+      "n": "Ropa vieja del bebé",
+      "b": "negro",
+      "w": "Si está en buen estado, lo mejor es regalarla o donarla; si está dañada, sirve de trapo. Ya inservible, va a la negra.",
+      "mat": "textil"
+    },
+    "hojas": {
+      "n": "Hojas secas y flores marchitas",
+      "b": "verde",
+      "w": "Son orgánicos: van a la verde o al compost de las matas.",
+      "mas": "En Bogotá, donde no hay ruta de orgánicos, la UAESP ha orientado ponerlos en la negra.",
+      "mat": "organico"
+    },
+    "papelhig": {
+      "n": "Papel higiénico usado",
+      "b": "negro",
+      "w": "Es un residuo sanitario: siempre a la negra. Sale todos los días, por eso la negra nunca falta.",
+      "f": "alta",
+      "zona": "bano",
+      "mat": "sanitario"
+    },
+    "rollo": {
+      "n": "Tubo de cartón del papel higiénico",
+      "b": "blanco",
+      "w": "El tubo es cartón limpio y seco: va a la blanca. ¡No a la negra con el papel!",
+      "f": "media",
+      "zona": "bano",
+      "mat": "papel"
+    },
+    "juguetemetal": {
+      "n": "Juguete de plástico con piezas de metal",
+      "b": "blanco",
+      "mat": "metal",
+      "w": "Va a la blanca: el reciclador separa el plástico del metal. Si sirve, regálalo.",
+      "porvalidar": true
+    },
+    "juguetemadera": {
+      "n": "Juguete de madera pintada, dañado",
+      "b": "negro",
+      "mat": "madera",
+      "w": "No va a la verde: la pintura y el barniz no se compostan. Si sirve, regálalo; dañado, a la negra.",
+      "porvalidar": true
+    },
+    "kumis": {
+      "n": "Bolsa de kumis con restos",
+      "b": "blanco",
+      "mat": "plastico",
+      "prep": [
+        "vaciar",
+        "lavar"
+      ],
+      "f": "alta",
+      "w": "Vacíala, enjuágala y escúrrela: la bolsa limpia va a la blanca. Sucio no es negra, ¡se lava!"
+    },
+    "condon": {
+      "n": "Condón usado",
+      "b": "negro",
+      "mat": "sanitario",
+      "f": "baja",
+      "w": "Anudado y envuelto en papel, a la negra. Nunca al sanitario: tapa las tuberías.",
+      "zona": "bano"
+    },
+    "toalla": {
+      "n": "Toalla higiénica usada",
+      "b": "negro",
+      "mat": "sanitario",
+      "f": "media",
+      "w": "Envuelta en su empaque o en papel, a la negra. Nunca al sanitario.",
+      "zona": "bano"
+    },
+    "panal": {
+      "n": "Pañal usado del bebé",
+      "b": "negro",
+      "mat": "sanitario",
+      "f": "alta",
+      "w": "Cerrado con sus cintas, a la negra. Si se puede, primero el popó al sanitario.",
+      "zona": "bano"
+    },
+    "gasa": {
+      "n": "Gasa usada",
+      "b": "negro",
+      "mat": "sanitario",
+      "f": "baja",
+      "w": "Lo de primeros auxilios usado va a la negra, en una bolsita cerrada.",
+      "zona": "bano"
+    },
+    "curita": {
+      "n": "Curitas usadas",
+      "b": "negro",
+      "mat": "sanitario",
+      "f": "baja",
+      "w": "A la negra: son residuos sanitarios.",
+      "zona": "bano"
+    },
+    "cepillo": {
+      "n": "Cepillo de dientes gastado",
+      "b": "negro",
+      "mat": "plastico",
+      "f": "baja",
+      "w": "Mezcla plástico y cerdas: va a la negra. Hay cepillos de bambú con cabezal cambiable: eso es reducir.",
+      "zona": "bano"
+    },
+    "jabonpedazo": {
+      "n": "Pedacito de jabón",
+      "b": "negro",
+      "mat": "organico",
+      "f": "baja",
+      "w": "El pedacito que ya no sirve va a la negra. Mejor aún: júntalo con la barra nueva y úsalo hasta el final.",
+      "zona": "bano"
+    },
+    "cuchilla": {
+      "n": "Cuchilla de afeitar desechable",
+      "b": "negro",
+      "mat": "metal",
+      "f": "baja",
+      "w": "Con su protector o envuelta para que nadie se corte, a la negra. Una máquina de cuchillas cambiables reduce residuos.",
+      "zona": "bano"
+    },
+    "detergente": {
+      "n": "Galón de detergente con un poco adentro",
+      "b": "blanco",
+      "w": "Los envases de aseo son plástico aprovechable: se vacía lo que quede (sin mezclar productos), se tapa y va a la blanca.",
+      "f": "media",
+      "prep": [
+        "vaciar"
+      ],
+      "mat": "plastico"
+    },
+    "bolsaplastica": {
+      "n": "Bolsa plástica del supermercado",
+      "b": "blanco",
+      "w": "Limpia y seca es plástico aprovechable. Mejor todavía: reutilízala o lleva tu bolsa de tela al mercado.",
+      "f": "alta",
+      "mat": "plastico"
+    },
+    "granos": {
+      "n": "Empaque vacío de arroz",
+      "b": "blanco",
+      "w": "Los empaques de granos son plástico limpio y seco: se sacuden para que no queden granos y van a la blanca.",
+      "f": "media",
+      "mat": "plastico"
+    },
+    "crema": {
+      "n": "Tarro de crema corporal con restos",
+      "b": "blanco",
+      "w": "Con restos de crema contamina la bolsa: se saca lo que quede, se enjuaga y el tarro va a la blanca.",
+      "f": "media",
+      "prep": [
+        "lavar"
+      ],
+      "zona": "bano",
+      "mat": "plastico"
+    },
+    "tapas": {
+      "n": "Tapas plásticas",
+      "b": "blanco",
+      "w": "Las tapas son plástico aprovechable: limpias, a la blanca (o júntalas para entregarlas a una campaña de recolección).",
+      "f": "media",
+      "mat": "plastico"
+    },
+    "vinipel": {
+      "n": "Vinipel limpio",
+      "b": "blanco",
+      "w": "Película plástica limpia: es aprovechable. Si quedó con grasa o comida pegada, ya va a la negra.",
+      "f": "baja",
+      "mat": "plastico"
+    },
+    "cajadomicilio": {
+      "n": "Caja de cartón de un domicilio",
+      "b": "blanco",
+      "w": "Cartón seco y plegado, para que ocupe menos: a la blanca. Si se mojó o tiene grasa, ya no se aprovecha.",
+      "f": "alta",
+      "mat": "papel",
+      "mas": "Res. 2184/2019, art. 4: la blanca es para plástico, vidrio, metales, multicapa, papel y cartón."
+    },
+    "plegadiza": {
+      "n": "Caja vacía de un medicamento",
+      "b": "blanco",
+      "w": "La caja de cartón es aprovechable: a la blanca. Lo que tenga pastillas o restos de medicamento va al Punto Azul de la droguería.",
+      "f": "media",
+      "mat": "papel"
+    },
+    "periodico": {
+      "n": "Periódico viejo",
+      "b": "blanco",
+      "w": "Papel seco y limpio: va a la blanca. Antes, sirve para envolver o proteger cosas.",
+      "f": "media",
+      "mat": "papel"
+    },
+    "cuaderno": {
+      "n": "Cuaderno viejo",
+      "b": "blanco",
+      "w": "Papel aprovechable: a la blanca. Las hojas en blanco se pueden reutilizar, y el espiral de metal se puede quitar.",
+      "f": "media",
+      "mat": "papel"
+    },
+    "factura": {
+      "n": "Factura impresa",
+      "b": "blanco",
+      "w": "Papel impreso, limpio y seco: va a la blanca. Si la factura llega en digital, mucho mejor.",
+      "f": "media",
+      "mat": "papel"
+    },
+    "frascocafe": {
+      "n": "Frasco de café soluble con restos",
+      "b": "blanco",
+      "w": "El vidrio es aprovechable: se le sacan los restos, se enjuaga y va a la blanca, con su tapa.",
+      "f": "media",
+      "prep": [
+        "lavar"
+      ],
+      "mat": "vidrio"
+    },
+    "botellalicor": {
+      "n": "Botella de vino con un cuncho",
+      "b": "blanco",
+      "w": "Se vacía el cuncho y la botella de vidrio va a la blanca. Con cuidado: si se rompe, el vidrio se envuelve para que nadie se corte.",
+      "f": "baja",
+      "prep": [
+        "vaciar"
+      ],
+      "mat": "vidrio"
+    },
+    "atun": {
+      "n": "Lata de atún con aceite",
+      "b": "blanco",
+      "w": "Con aceite y restos huele y contamina: se lava, se escurre y la lata va a la blanca.",
+      "f": "alta",
+      "prep": [
+        "lavar"
+      ],
+      "mat": "metal"
+    },
+    "aluminio": {
+      "n": "Papel aluminio limpio",
+      "b": "blanco",
+      "w": "Limpio y hecho una bola es metal aprovechable. Con grasa o comida pegada, va a la negra.",
+      "f": "baja",
+      "mat": "metal"
+    },
+    "aerosol": {
+      "n": "Desodorante en aerosol vacío",
+      "b": "blanco",
+      "w": "Totalmente vacío es metal aprovechable: va a la blanca. Nunca se perfora ni se quema, porque está presurizado.",
+      "f": "baja",
+      "zona": "bano",
+      "mat": "metal"
+    },
+    "icopor": {
+      "n": "Bandeja de icopor de la carne",
+      "b": "blanco",
+      "w": "El icopor es plástico: limpio y seco va a la blanca. Con sangre o grasa contamina; por eso primero se lava.",
+      "f": "media",
+      "prep": [
+        "lavar"
+      ],
+      "mat": "plastico"
+    },
+    "icoporbloque": {
+      "n": "Icopor protector de un electrodoméstico",
+      "b": "blanco",
+      "w": "Icopor limpio y seco: es plástico aprovechable y va a la blanca (o se guarda para un trasteo).",
+      "f": "baja",
+      "mat": "plastico"
+    },
+    "leche": {
+      "n": "Caja de leche con un cuncho",
+      "b": "blanco",
+      "w": "Se vacía y se aplana: es multicapa (Tetra Pak) y va a la blanca.",
+      "f": "alta",
+      "prep": [
+        "vaciar"
+      ],
+      "mat": "papel",
+      "mas": "Res. 2184/2019, art. 4: la blanca es para plástico, vidrio, metales, multicapa, papel y cartón."
+    },
+    "cascaras": {
+      "n": "Cáscaras de papa y cebolla",
+      "b": "verde",
+      "w": "Cáscaras de frutas y verduras: orgánico aprovechable, a la verde (sirven para compost).",
+      "f": "alta",
+      "mat": "organico"
+    },
+    "citricos": {
+      "n": "Cáscaras de naranja",
+      "b": "verde",
+      "w": "Las cáscaras de cítricos son orgánicas: van a la verde.",
+      "f": "media",
+      "mat": "organico"
+    },
+    "huesos": {
+      "n": "Huesos del almuerzo",
+      "b": "verde",
+      "w": "Los huesos son restos de comida: van a la verde, con las demás sobras.",
+      "f": "media",
+      "mat": "organico"
+    },
+    "medias": {
+      "n": "Medias sin pareja",
+      "b": "negro",
+      "w": "Los textiles no van en la blanca. Si están buenas se reutilizan o se donan; rotas, van a la negra.",
+      "f": "media",
+      "mat": "textil"
+    },
+    "zapatos": {
+      "n": "Zapatos dañados",
+      "b": "negro",
+      "w": "Si tienen arreglo, al zapatero; si están en buen estado, se donan. Inservibles, van a la negra.",
+      "f": "baja",
+      "mat": "textil"
+    },
+    "trapo": {
+      "n": "Trapo de cocina gastado",
+      "b": "negro",
+      "w": "Un trapo sucio y gastado ya no se aprovecha: va a la negra.",
+      "f": "media",
+      "mat": "textil"
+    },
+    "panitos": {
+      "n": "Pañitos húmedos usados",
+      "b": "negro",
+      "w": "Van a la negra, nunca al inodoro: no se deshacen y tapan las tuberías.",
+      "f": "alta",
+      "zona": "bano",
+      "mat": "sanitario"
+    },
+    "copitos": {
+      "n": "Copitos de algodón usados",
+      "b": "negro",
+      "w": "Residuo sanitario: a la negra (nunca al inodoro).",
+      "f": "media",
+      "zona": "bano",
+      "mat": "sanitario"
+    },
+    "polvo": {
+      "n": "Polvo del barrido",
+      "b": "negro",
+      "w": "Polvo, pelos y basuritas del barrido no se aprovechan: van a la negra.",
+      "f": "media",
+      "mat": "sanitario"
+    },
+    "cargador": {
+      "n": "Cargador de celular dañado",
+      "b": "especial",
+      "w": "Es un aparato eléctrico (RAEE): va a un punto de recolección de RAEE o al comercio donde se compra uno nuevo, nunca a la bolsa.",
+      "f": "baja",
+      "mat": "electronico",
+      "mas": "Ley 1672/2013 y Res. 851/2022: el productor pone los puntos de recolección, sin costo para el usuario."
+    },
+    "insecticida": {
+      "n": "Insecticida en aerosol",
+      "b": "especial",
+      "w": "Los envases de insecticida, aunque sean de la casa, tienen plan posconsumo: se llevan al punto de recolección.",
+      "f": "baja",
+      "mat": "peligroso",
+      "mas": "Res. 1675/2013: planes posconsumo de plaguicidas, incluidos los de uso doméstico."
+    },
+    "pintura": {
+      "n": "Lata de pintura con restos",
+      "b": "especial",
+      "w": "La pintura con restos es un residuo peligroso: se entrega en un punto de recolección o a un gestor, nunca al desagüe ni a la bolsa.",
+      "f": "baja",
+      "mat": "peligroso"
+    },
+    "bombilloled": {
+      "n": "Bombillo LED fundido",
+      "b": "especial",
+      "w": "Los bombillos, LED o ahorradores, se llevan a los puntos de recolección de bombillas.",
+      "f": "baja",
+      "mat": "electronico",
+      "mas": "Res. 851/2022: sistemas de recolección de pilas, bombillas y aparatos eléctricos."
+    }
+  },
+  "momentos": {
+    "m-bolsa": {
+      "tipo": "Reducir y reutilizar",
+      "e": "🛍️",
+      "t": "Van a hacer el mercado de la semana. ¿Qué es mejor?",
+      "o": [
+        {
+          "t": "Llevar bolsas de tela o un carrito",
+          "ok": true
+        },
+        {
+          "t": "Pedir bolsas plásticas nuevas cada vez",
+          "ok": false
+        },
+        {
+          "t": "Pedir doble bolsa para que no se rompa",
+          "ok": false
+        }
+      ],
+      "w": "Lo mejor es no generar el residuo: reducir y reutilizar van antes que reciclar."
+    },
+    "m-tinto": {
+      "tipo": "Reducir y reutilizar",
+      "e": "☕",
+      "t": "Para tomarse el tinto todos los días, ¿qué es mejor?",
+      "o": [
+        {
+          "t": "Una taza propia, que se lava",
+          "ok": true
+        },
+        {
+          "t": "Un vaso de papel nuevo cada vez",
+          "ok": false
+        },
+        {
+          "t": "Un vaso de icopor",
+          "ok": false
+        }
+      ],
+      "w": "Una taza evita cientos de vasos al año. Reducir va antes que reciclar."
+    },
+    "m-revolver": {
+      "tipo": "Reducir y reutilizar",
+      "e": "🥄",
+      "t": "Para revolver el azúcar del café, ¿qué es mejor?",
+      "o": [
+        {
+          "t": "Una cuchara que se lava",
+          "ok": true
+        },
+        {
+          "t": "Un mezclador plástico",
+          "ok": false
+        },
+        {
+          "t": "Un palito de madera desechable",
+          "ok": false
+        }
+      ],
+      "w": "La cuchara se reutiliza mil veces. Los mezcladores plásticos ya están prohibidos desde 2024.",
+      "mas": "Ley 2232/2022."
+    },
+    "m-ropa": {
+      "tipo": "Reducir y reutilizar",
+      "e": "👕",
+      "t": "La ropa que ya no le sirve al bebé está en buen estado. ¿Qué es mejor?",
+      "o": [
+        {
+          "t": "Regalarla o donarla",
+          "ok": true
+        },
+        {
+          "t": "Echarla a la bolsa blanca",
+          "ok": false
+        },
+        {
+          "t": "Botarla a la negra de una vez",
+          "ok": false
+        }
+      ],
+      "w": "Reutilizar va antes que botar: la ropa en buen estado sigue sirviendo a otro bebé. La ropa no va en la bolsa blanca."
+    },
+    "m-imprimir": {
+      "tipo": "Reducir y reutilizar",
+      "e": "🖨️",
+      "t": "Necesitas revisar un informe de 20 páginas. ¿Qué es mejor?",
+      "o": [
+        {
+          "t": "Leerlo en pantalla y comentarlo en digital",
+          "ok": true
+        },
+        {
+          "t": "Imprimirlo a una cara",
+          "ok": false
+        },
+        {
+          "t": "Imprimir dos copias por si acaso",
+          "ok": false
+        }
+      ],
+      "w": "Reducir: lo que no se imprime no se vuelve residuo. Si hay que imprimir, a doble cara."
+    },
+    "m-promo": {
+      "tipo": "Reducir",
+      "e": "🛒",
+      "t": "En el supermercado hay una promoción: «Lleve 3 yogures y pague 2». En la casa solo se comen 2 antes de que se venzan. ¿Qué hacen?",
+      "o": [
+        {
+          "t": "Llevar solo lo que necesitan",
+          "ok": true
+        },
+        {
+          "t": "Llevar los 3: salen más baratos",
+          "ok": false
+        },
+        {
+          "t": "Llevar 6 para aprovechar dos veces",
+          "ok": false
+        }
+      ],
+      "w": "Las promociones que generan sobreconsumo terminan en comida y empaques botados. Comprar solo lo necesario es la primera R: reducir."
+    },
+    "m-frascos": {
+      "tipo": "Reutilizar",
+      "e": "🫙",
+      "t": "Se acabó la mermelada y el frasco de vidrio quedó limpio. ¿Qué es lo mejor?",
+      "o": [
+        {
+          "t": "Reutilizarlo para guardar granos o alimentos",
+          "ok": true
+        },
+        {
+          "t": "Botarlo a la negra",
+          "ok": false
+        },
+        {
+          "t": "Echarlo a la verde",
+          "ok": false
+        }
+      ],
+      "w": "Reutilizar va antes que reciclar: el frasco sirve años en la alacena. Cuando ya no sirva, limpio a la blanca."
+    },
+    "m-reparar": {
+      "tipo": "Reducir y reutilizar",
+      "e": "🔧",
+      "t": "La licuadora dejó de funcionar: el motor está bien, pero se dañó el interruptor. ¿Qué es mejor?",
+      "o": [
+        {
+          "t": "Repararla",
+          "ok": true
+        },
+        {
+          "t": "Comprar una nueva y botar la vieja a la negra",
+          "ok": false
+        },
+        {
+          "t": "Guardarla dañada para siempre",
+          "ok": false
+        }
+      ],
+      "w": "Reparar antes de reemplazar evita un residuo eléctrico y ahorra plata. Si un aparato ya no tiene arreglo, va a un punto de recolección (RAEE), nunca a la bolsa."
+    },
+    "m-granel": {
+      "tipo": "Reducir",
+      "e": "🛍️",
+      "t": "En la tienda del barrio venden arroz y fríjol a granel. ¿Cómo hacen el mercado?",
+      "o": [
+        {
+          "t": "Llevar sus propios frascos y bolsas de tela",
+          "ok": true
+        },
+        {
+          "t": "Pedir una bolsa plástica para cada grano",
+          "ok": false
+        },
+        {
+          "t": "Comprar los paquetes pequeños individuales",
+          "ok": false
+        }
+      ],
+      "w": "Comprar a granel con envases propios evita decenas de empaques al mes."
+    },
+    "m-agua": {
+      "tipo": "Reducir",
+      "e": "💧",
+      "t": "En la casa se compran 12 botellitas de agua cada semana. ¿Qué cambio reduce más residuos?",
+      "o": [
+        {
+          "t": "Poner un filtro y llenar botellas reutilizables",
+          "ok": true
+        },
+        {
+          "t": "Comprar botellitas más pequeñas",
+          "ok": false
+        },
+        {
+          "t": "Reciclar todas las botellitas en la blanca",
+          "ok": false
+        }
+      ],
+      "w": "Reciclar está bien, pero el mejor residuo es el que no se genera: con filtro y botella propia desaparecen 600 botellas al año."
+    },
+    "m-menu": {
+      "tipo": "Consumo sostenible",
+      "e": "🥕",
+      "t": "Cada semana se bota media bolsa de frutas y verduras que se dañaron. ¿Qué ayuda más?",
+      "o": [
+        {
+          "t": "Comprar más barato para que duela menos botarlo",
+          "ok": false
+        },
+        {
+          "t": "Planear el menú y comprar solo lo que se va a comer",
+          "ok": true
+        },
+        {
+          "t": "Echarlo todo a la verde, que es compost",
+          "ok": false
+        }
+      ],
+      "w": "El desperdicio de comida se evita antes de comprar: lista, menú y porciones. Lo que sí sobra va a la verde."
+    },
+    "m-termo": {
+      "tipo": "Reutilizar",
+      "e": "🥤",
+      "t": "Llega un compañero nuevo y pregunta qué usar para el agua y el tinto en la oficina.",
+      "o": [
+        {
+          "t": "Usar vasos desechables, que son más higiénicos",
+          "ok": false
+        },
+        {
+          "t": "Traer su propio termo o pocillo",
+          "ok": true
+        },
+        {
+          "t": "Usar un vaso desechable y botarlo en la blanca",
+          "ok": false
+        }
+      ],
+      "w": "Un pocillo propio evita unos 250 vasos al año por persona. Lavado, es igual de higiénico."
+    },
+    "m-correo": {
+      "tipo": "Reducir",
+      "e": "📧",
+      "t": "Hay que firmar un contrato con un cliente. ¿Qué es mejor?",
+      "o": [
+        {
+          "t": "Firmarlo digitalmente y guardarlo en la nube",
+          "ok": true
+        },
+        {
+          "t": "Imprimirlo, firmarlo y escanearlo",
+          "ok": false
+        },
+        {
+          "t": "Imprimir dos copias por si acaso",
+          "ok": false
+        }
+      ],
+      "w": "La firma digital tiene la misma validez y evita papel, tinta y mensajería."
+    },
+    "m-cartucho": {
+      "tipo": "Reutilizar",
+      "e": "🖨️",
+      "t": "Se acabó la tinta de la impresora. ¿Qué es mejor?",
+      "o": [
+        {
+          "t": "Comprar una impresora nueva, que sale casi igual",
+          "ok": false
+        },
+        {
+          "t": "Botar el cartucho a la negra y comprar otro",
+          "ok": false
+        },
+        {
+          "t": "Recargar el cartucho o pedir uno remanufacturado",
+          "ok": true
+        }
+      ],
+      "w": "Un cartucho se puede recargar varias veces. Cuando ya no sirve, va al programa posconsumo del fabricante."
+    },
+    "m-cumple": {
+      "tipo": "Consumo sostenible",
+      "e": "🎂",
+      "t": "Van a celebrar un cumpleaños en la oficina. ¿Cómo lo organizan?",
+      "o": [
+        {
+          "t": "Con platos, vasos y cubiertos desechables",
+          "ok": false
+        },
+        {
+          "t": "Con los pocillos, platos y cubiertos de la cocina",
+          "ok": true
+        },
+        {
+          "t": "Con desechables de cartón, que se reciclan",
+          "ok": false
+        }
+      ],
+      "w": "Una celebración con desechables deja una bolsa llena en una hora. Lo reutilizable no deja residuo."
+    },
+    "m-equipo": {
+      "tipo": "Reutilizar",
+      "e": "💻",
+      "t": "Cambiaron los computadores y los viejos todavía funcionan. ¿Qué hacen?",
+      "o": [
+        {
+          "t": "Donarlos o repotenciarlos para que alguien más los use",
+          "ok": true
+        },
+        {
+          "t": "Guardarlos en una bodega por si acaso",
+          "ok": false
+        },
+        {
+          "t": "Botarlos en la caneca negra",
+          "ok": false
+        }
+      ],
+      "w": "Un computador que funciona sirve años más. Cuando ya no sirva, va a un gestor de RAEE, nunca a la caneca."
+    },
+    "m-sobres": {
+      "tipo": "Reutilizar",
+      "e": "✉️",
+      "t": "Llegaron muchas cajas y sobres de mensajería en buen estado. ¿Qué es lo mejor?",
+      "o": [
+        {
+          "t": "Echarlos de una vez a la blanca",
+          "ok": false
+        },
+        {
+          "t": "Botarlos, porque tienen cinta",
+          "ok": false
+        },
+        {
+          "t": "Guardarlos para los próximos envíos",
+          "ok": true
+        }
+      ],
+      "w": "Reutilizar va antes que reciclar: una caja buena hace varios viajes antes de ir a la blanca."
+    },
+    "m-coca": {
+      "tipo": "Reutilizar",
+      "e": "🍱",
+      "t": "Van a pedir almuerzo para llevar al restaurante de la esquina. ¿Qué es mejor?",
+      "o": [
+        {
+          "t": "Llevar su propia coca o recipiente",
+          "ok": true
+        },
+        {
+          "t": "Pedirlo en icopor, que guarda el calor",
+          "ok": false
+        },
+        {
+          "t": "Pedir doble bolsa para que no se riegue",
+          "ok": false
+        }
+      ],
+      "w": "El icopor casi nunca se aprovecha. Con la coca propia el almuerzo no deja residuo."
+    },
+    "m-pitillo": {
+      "tipo": "Reducir",
+      "e": "🥤",
+      "t": "En la cafetería sirven los jugos con pitillo plástico. ¿Qué hacen?",
+      "o": [
+        {
+          "t": "Pedir dos pitillos para compartir",
+          "ok": false
+        },
+        {
+          "t": "Pedir el jugo sin pitillo",
+          "ok": true
+        },
+        {
+          "t": "Usar el pitillo y echarlo a la blanca",
+          "ok": false
+        }
+      ],
+      "w": "Un pitillo se usa minutos y dura cientos de años. Si no se necesita, el mejor pitillo es ninguno."
+    },
+    "m-porcion": {
+      "tipo": "Consumo sostenible",
+      "e": "🍽️",
+      "t": "En el almuerzo tipo bufé, ¿cómo se sirven?",
+      "o": [
+        {
+          "t": "Bastante, por si acaso",
+          "ok": false
+        },
+        {
+          "t": "Lleno, y lo que sobre a la verde",
+          "ok": false
+        },
+        {
+          "t": "Poco, y repetir si quedan con hambre",
+          "ok": true
+        }
+      ],
+      "w": "La comida que se bota también gastó agua, energía y transporte. Servir poco y repetir evita el desperdicio."
+    },
+    "m-salsas": {
+      "tipo": "Reducir",
+      "e": "🥫",
+      "t": "Para las salsas de la cafetería, ¿qué genera menos residuos?",
+      "o": [
+        {
+          "t": "Sobrecitos individuales",
+          "ok": false
+        },
+        {
+          "t": "Dispensadores grandes que se rellenan",
+          "ok": true
+        },
+        {
+          "t": "Sobrecitos, pero echarlos a la blanca",
+          "ok": false
+        }
+      ],
+      "w": "Los sobrecitos están sucios y casi nunca se aprovechan. Un dispensador rellenable no deja residuo en cada almuerzo."
+    },
+    "m-sobra": {
+      "tipo": "Consumo sostenible",
+      "e": "🥡",
+      "t": "Les sirvieron más de lo que pueden comer. ¿Qué hacen?",
+      "o": [
+        {
+          "t": "Llevarse lo que sobra en su coca para la comida",
+          "ok": true
+        },
+        {
+          "t": "Dejarlo en el plato",
+          "ok": false
+        },
+        {
+          "t": "Botarlo en la caneca negra",
+          "ok": false
+        }
+      ],
+      "w": "Lo que sobra sigue siendo comida. Guardado en la coca, es la comida de la noche y no un residuo."
+    },
+    "m-servilleta": {
+      "tipo": "Reducir",
+      "e": "🧻",
+      "t": "En cada almuerzo la gente saca un puñado de servilletas. ¿Qué es mejor?",
+      "o": [
+        {
+          "t": "Sacar varias por si acaso",
+          "ok": false
+        },
+        {
+          "t": "Tomar solo una, o traer servilleta de tela",
+          "ok": true
+        },
+        {
+          "t": "Sacar varias y botar las limpias en la blanca",
+          "ok": false
+        }
+      ],
+      "w": "Las servilletas usadas van a la negra y no se aprovechan: la clave es usar menos."
+    }
+  },
+  "preguntas": [
+    {
+      "q": "La R al cubo de SepaR³a son las 3R. ¿Cuál es la primera y la más importante?",
+      "o": [
+        "Reducir",
+        "Reciclar",
+        "Reutilizar",
+        "Rellenar"
+      ],
+      "a": 0,
+      "w": "Reducir: el mejor residuo es el que no se genera. Después reutilizar y, al final, reciclar."
+    },
+    {
+      "q": "¿Cuál de estas acciones REDUCE los residuos de la casa?",
+      "o": [
+        "Comprar a granel y con bolsa de tela",
+        "Separar bien la bolsa blanca",
+        "Lavar los envases",
+        "Sacar la basura a tiempo"
+      ],
+      "a": 0,
+      "w": "Separar es reciclar; comprar a granel y con bolsa propia evita que el residuo exista."
+    },
+    {
+      "q": "Usar por el otro lado las hojas impresas es…",
+      "o": [
+        "Reutilizar",
+        "Reducir",
+        "Reciclar",
+        "Ninguna"
+      ],
+      "a": 0,
+      "w": "Es reutilizar: le das otro uso antes de que sea residuo."
+    },
+    {
+      "q": "¿Cuál de estas compras ayuda a REDUCIR residuos?",
+      "o": [
+        "Productos recargables (refill)",
+        "La promoción «lleve 3 y pague 2»",
+        "Paquetes individuales pequeños",
+        "Productos con doble empaque"
+      ],
+      "a": 0,
+      "w": "El refill reutiliza el envase que ya tienes: menos tarros nuevos."
+    },
+    {
+      "q": "¿En qué orden van las 3R?",
+      "o": [
+        "Reducir, reutilizar, reciclar",
+        "Reciclar, reducir, reutilizar",
+        "Reutilizar, reciclar, reducir",
+        "Da igual el orden"
+      ],
+      "a": 0,
+      "w": "Primero se evita el residuo, luego se le da otro uso y solo al final se recicla."
+    },
+    {
+      "q": "Antes de comprar algo nuevo, ¿cuál es la mejor pregunta?",
+      "o": [
+        "¿De verdad lo necesito?",
+        "¿Está en promoción?",
+        "¿Viene en caja bonita?",
+        "¿Cuántos colores hay?"
+      ],
+      "a": 0,
+      "w": "Muchas compras terminan en la caneca en semanas. Preguntarse si se necesita es reducir."
+    },
+    {
+      "q": "¿Cuál de estos productos genera MENOS residuos?",
+      "o": [
+        "Jabón en barra sin empaque",
+        "Jabón líquido en tarro pequeño",
+        "Jabón en sobres individuales",
+        "Toallitas jabonosas"
+      ],
+      "a": 0,
+      "w": "La barra sin empaque no deja nada al acabarse."
+    },
+    {
+      "q": "¿Qué significa comprar a granel?",
+      "o": [
+        "Llevar el recipiente y comprar solo la cantidad que se necesita",
+        "Comprar mucho para que salga barato",
+        "Comprar en el supermercado grande",
+        "Comprar productos importados"
+      ],
+      "a": 0,
+      "w": "A granel no hay empaque nuevo y no se compra de más."
+    },
+    {
+      "q": "Un electrodoméstico se daña por una pieza pequeña. ¿Qué es lo más sostenible?",
+      "o": [
+        "Repararlo",
+        "Comprar uno nuevo",
+        "Guardarlo en un cajón",
+        "Botarlo en la negra"
+      ],
+      "a": 0,
+      "w": "Reparar alarga la vida del aparato y evita un residuo electrónico."
+    },
+    {
+      "q": "¿Cuál de estas es una forma de REUTILIZAR?",
+      "o": [
+        "Usar frascos de vidrio para guardar granos",
+        "Echar el frasco a la blanca",
+        "Comprar frascos nuevos",
+        "Romper el frasco para que ocupe menos"
+      ],
+      "a": 0,
+      "w": "Darle un segundo uso a un envase es reutilizar."
+    },
+    {
+      "q": "¿Qué pasa con la comida que se bota?",
+      "o": [
+        "Se pierde también el agua, la energía y el transporte que costó producirla",
+        "Nada, porque se descompone",
+        "Se vuelve abono sola en el relleno",
+        "Ayuda a los recicladores"
+      ],
+      "a": 0,
+      "w": "En un relleno la comida produce gases y lixiviados. Lo mejor es no desperdiciarla."
+    },
+    {
+      "q": "¿Cuál de estos hábitos de oficina reduce más papel?",
+      "o": [
+        "Revisar y firmar documentos en pantalla",
+        "Imprimir a color",
+        "Imprimir por una sola cara",
+        "Imprimir copias por si acaso"
+      ],
+      "a": 0,
+      "w": "Lo digital evita papel, tinta y energía de impresión."
+    },
+    {
+      "q": "¿Qué es mejor para el planeta: un producto que dura 10 años o diez que duran uno?",
+      "o": [
+        "El que dura 10 años",
+        "Diez que duran uno, porque son más baratos",
+        "Da lo mismo",
+        "Diez que duran uno, si se reciclan"
+      ],
+      "a": 0,
+      "w": "Comprar duradero es reducir: un solo producto en vez de diez residuos."
+    },
+    {
+      "q": "La ropa que ya no usas pero está en buen estado, ¿qué es mejor?",
+      "o": [
+        "Donarla, venderla o intercambiarla",
+        "Botarla en la negra",
+        "Echarla a la blanca",
+        "Guardarla para siempre"
+      ],
+      "a": 0,
+      "w": "Que alguien más la use es reutilizar. La moda es una de las industrias que más residuos genera."
+    },
+    {
+      "q": "¿Qué es la economía circular?",
+      "o": [
+        "Mantener los materiales en uso el mayor tiempo posible",
+        "Comprar en tiendas redondas",
+        "Botar todo en una sola caneca",
+        "Usar y botar rápido para mover la economía"
+      ],
+      "a": 0,
+      "w": "Diseñar, usar, reparar, reutilizar y reciclar para que casi nada llegue al relleno."
+    },
+    {
+      "q": "¿Cuál de estas opciones es un hábito de consumo sostenible?",
+      "o": [
+        "Elegir productos locales y de temporada",
+        "Comprar frutas importadas en bandeja de icopor",
+        "Comprar porciones individuales",
+        "Comprar lo más barato aunque se dañe pronto"
+      ],
+      "a": 0,
+      "w": "Lo local y de temporada viaja menos y llega con menos empaque."
+    },
+    {
+      "q": "Para el café de la mañana en la oficina, ¿qué genera menos residuos?",
+      "o": [
+        "Cafetera de filtro con café molido",
+        "Cápsulas individuales",
+        "Café instantáneo en sobrecitos",
+        "Vasos de café comprados afuera"
+      ],
+      "a": 0,
+      "w": "La borra del filtro va a la verde y se vuelve abono; las cápsulas casi nunca se aprovechan."
+    },
+    {
+      "q": "Si un producto viene con mucho empaque, ¿qué puedes hacer?",
+      "o": [
+        "Preferir otro con menos empaque o a granel",
+        "Comprarlo igual y reciclar el empaque",
+        "Comprar dos para aprovechar",
+        "Nada, no se puede hacer nada"
+      ],
+      "a": 0,
+      "w": "Elegir menos empaque es reducir: cada compra es un voto por cómo se hacen las cosas."
+    },
+    {
+      "q": "¿Cuál de estos objetos es de un solo uso y conviene evitar?",
+      "o": [
+        "Mezcladores plásticos para el café",
+        "Una cuchara metálica",
+        "Un pocillo de cerámica",
+        "Una botella de vidrio retornable"
+      ],
+      "a": 0,
+      "w": "Se usan segundos y quedan como residuo. Una cuchara se lava y se usa años."
+    },
+    {
+      "q": "Las bolsas de tela del mercado, ¿cuándo son mejores que las plásticas?",
+      "o": [
+        "Cuando se reutilizan muchas veces",
+        "Siempre, aunque se usen una sola vez",
+        "Nunca",
+        "Solo si son de colores"
+      ],
+      "a": 0,
+      "w": "Una bolsa de tela gasta más recursos al fabricarse: se gana cuando se usa una y otra vez."
+    }
+  ],
+  "conversar": [
+    "¿Dónde está el punto de separación de nuestra casa y de nuestra oficina? ¿Tiene los colores vigentes?",
+    "¿Qué residuo nos cuesta más separar? ¿Qué cambiaríamos desde mañana?",
+    "¿Qué podemos dejar de usar: vasos desechables, mezcladores, bolsas…?"
+  ],
+  "dato": "En la casa, no separar tiene una medida pedagógica; en la empresa, una multa tipo 3 (Ley 1801, art. 94 num. 2)."
+}

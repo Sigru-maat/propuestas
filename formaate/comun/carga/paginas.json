@@ -1,0 +1,85 @@
+{
+ "nota": "Lo que cambia en la pantalla de carga de cada página: el nombre (en la letra del logo, marca/*-texto-blanco.svg) y las frases. Todo lo demás es igual y vive en carga.html. Después de cambiar algo: python3 -I comun/carga/aplicar.py",
+ "paginas": {
+  "index.html": {
+   "nombre": "ForMAATe",
+   "svg": "marca/formaate-texto-blanco.svg",
+   "raiz": "",
+   "espera": 20,
+   "evento": "",
+   "paso0": "Abriendo el portal",
+   "frases": [
+    "Sacudiendo el polvo de las canecas…",
+    "Separando el icopor del cartón…",
+    "Mezclando el mortero…",
+    "Lavando los frascos antes de reciclarlos…",
+    "Apilando los escombros limpios…",
+    "Vaciando la caneca de la cafetería…",
+    "Contando las tapas de las botellas…",
+    "Poniéndose el casco y las botas…",
+    "Doblando las cajas de cartón…",
+    "Buscando la bolsa blanca…",
+    "Barriendo la obra…",
+    "Regando las matas de la oficina…"
+   ]
+  },
+  "simrcd/index.html": {
+   "nombre": "Sim RCD",
+   "svg": "../marca/simrcd-texto-blanco.svg",
+   "raiz": "../",
+   "espera": 60,
+   "evento": "",
+   "paso0": "Abriendo el proyecto",
+   "frases": [
+    "Poniéndose el casco…",
+    "Mezclando el mortero…",
+    "Separando el icopor del cartón…",
+    "Convenciendo a la volqueta de que no vaya al botadero…",
+    "Contando ladrillos uno por uno…",
+    "Buscando la cinta métrica que alguien se llevó…",
+    "Lavando las llantas antes de salir a la calle…",
+    "Rotulando los puntos de acopio…",
+    "Doblando los planos sin romperlos…",
+    "Pidiéndole al topógrafo que deje de mirar por el lente…",
+    "Ordenando la madera por tamaños…",
+    "Echándole agua al polvo…",
+    "Revisando que el chaleco sí sea reflectivo…",
+    "Calculando cuánto escombro sale de un muro…",
+    "Afinando el pito de reversa…",
+    "Regando las matas de la oficina…",
+    "Leyendo la letra menuda de la resolución…",
+    "Sacando la llanta vieja del terreno…",
+    "Despertando a la retroexcavadora…",
+    "Poniéndole tapa al punto de peligrosos…",
+    "Barriendo el andén frente a la obra…",
+    "Firmando el acta de vecindad…",
+    "Midiendo dos veces para cortar una…",
+    "Haciendo tinto para la reunión…",
+    "Pesando la volqueta en la báscula…",
+    "Pintando la raya blanca del punto limpio…"
+   ]
+  },
+  "separa/index.html": {
+   "nombre": "SepaR³a",
+   "svg": "../marca/separa-texto-blanco.svg",
+   "raiz": "../",
+   "espera": 60,
+   "evento": "separa-entra",
+   "paso0": "Abriendo el edificio",
+   "frases": [
+    "Lavando las tazas del tinto…",
+    "Escurriendo la caja de jugo…",
+    "Aplastando las botellas…",
+    "Raspando el recipiente del almuerzo…",
+    "Guardando el tubo fluorescente entero…",
+    "Escondiendo los mezcladores (ya están prohibidos)…",
+    "Peinando a Maat para la clase…",
+    "Buscando la caneca verde…",
+    "Llenando la azucarera…",
+    "Pasando el aceite de la freidora a una botella…",
+    "Desarmando las cajas de cartón…",
+    "Prendiendo la cafetera del piso 1…"
+   ]
+  }
+ }
+}

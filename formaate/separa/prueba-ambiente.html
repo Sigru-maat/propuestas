@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SepaR³a · prueba de ambiente</title>
+<style>
+  html,body{margin:0;height:100%;background:#e9e5dd;overflow:hidden;font:600 14px/1.4 system-ui,sans-serif}
+  #lienzo{position:fixed;inset:0;width:100%;height:100%;display:block}
+  #etiquetas{position:fixed;inset:0;pointer-events:none}
+  .etq{position:absolute;transform:translate(-50%,-100%);background:rgba(15,23,27,.8);color:#fff;border-radius:8px;padding:2px 7px;font-size:12px;white-space:nowrap}
+  #info{position:fixed;left:10px;bottom:10px;background:rgba(15,23,27,.75);color:#dfe7e4;border-radius:10px;padding:6px 10px;font-size:12px}
+</style>
+<meta name="formaate-version" content="ddf7733-202611300949">
+</head>
+<body>
+<!-- Página de prueba de los ambientes de SepaR³a (no es el juego).
+     ?amb=casa|oficina|cafeteria   carga js/amb/<amb>.js con el motor de Sim RCD
+     ?amb=residuos                 muestra todos los residuos y el punto ecológico de js/residuos3d.js
+     &marcas                       pinta los puntos donde caen los residuos (residuos[]) y el punto ecológico
+     &con=residuos                 pone residuos de muestra en los puntos y el punto ecológico (si residuos3d.js existe)
+     &mover                        deja arrastrar y acercar la cámara con el mouse
+     Al terminar de cargar pone window.FOTO_LISTA = true (para herramientas/foto.py). -->
+<canvas id="lienzo"></canvas>
+<div id="etiquetas"></div>
+<div id="info">cargando…</div>
+<script type="importmap">{"imports": {"three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/", "../maatilda.js": "../maatilda.js?v=ddf7733-202611300949", "../comun/perfil.js": "../comun/perfil.js?v=ddf7733-202611300949", "../comun/three/examples/jsm/environments/RoomEnvironment.js": "../comun/three/examples/jsm/environments/RoomEnvironment.js?v=ddf7733-202611300949", "../comun/three/examples/jsm/utils/BufferGeometryUtils.js": "../comun/three/examples/jsm/utils/BufferGeometryUtils.js?v=ddf7733-202611300949", "../comun/three/examples/jsm/math/SimplexNoise.js": "../comun/three/examples/jsm/math/SimplexNoise.js?v=ddf7733-202611300949", "../comun/three/examples/jsm/postprocessing/GTAOPass.js": "../comun/three/examples/jsm/postprocessing/GTAOPass.js?v=ddf7733-202611300949", "../comun/three/examples/jsm/postprocessing/Pass.js": "../comun/three/examples/jsm/postprocessing/Pass.js?v=ddf7733-202611300949", "../comun/three/examples/jsm/postprocessing/UnrealBloomPass.js": "../comun/three/examples/jsm/postprocessing/UnrealBloomPass.js?v=ddf7733-202611300949", "../comun/three/examples/jsm/postprocessing/MaskPass.js": "../comun/three/examples/jsm/postprocessing/MaskPass.js?v=ddf7733-202611300949", "../comun/three/examples/jsm/postprocessing/EffectComposer.js": "../comun/three/examples/jsm/postprocessing/EffectComposer.js?v=ddf7733-202611300949", "../comun/three/examples/jsm/postprocessing/ShaderPass.js": "../comun/three/examples/jsm/postprocessing/ShaderPass.js?v=ddf7733-202611300949", "../comun/three/examples/jsm/postprocessing/OutputPass.js": "../comun/three/examples/jsm/postprocessing/OutputPass.js?v=ddf7733-202611300949", "../comun/three/examples/jsm/postprocessing/RenderPass.js": "../comun/three/examples/jsm/postprocessing/RenderPass.js?v=ddf7733-202611300949", "../comun/three/examples/jsm/geometries/RoundedBoxGeometry.js": "../comun/three/examples/jsm/geometries/RoundedBoxGeometry.js?v=ddf7733-202611300949", "../comun/three/examples/jsm/geometries/DecalGeometry.js": "../comun/three/examples/jsm/geometries/DecalGeometry.js?v=ddf7733-202611300949", "../comun/three/examples/jsm/shaders/GTAOShader.js": "../comun/three/examples/jsm/shaders/GTAOShader.js?v=ddf7733-202611300949", "../comun/three/examples/jsm/shaders/PoissonDenoiseShader.js": "../comun/three/examples/jsm/shaders/PoissonDenoiseShader.js?v=ddf7733-202611300949", "../comun/three/examples/jsm/shaders/OutputShader.js": "../comun/three/examples/jsm/shaders/OutputShader.js?v=ddf7733-202611300949", "../comun/three/examples/jsm/shaders/CopyShader.js": "../comun/three/examples/jsm/shaders/CopyShader.js?v=ddf7733-202611300949", "../comun/three/examples/jsm/shaders/LuminosityHighPassShader.js": "../comun/three/examples/jsm/shaders/LuminosityHighPassShader.js?v=ddf7733-202611300949", "../comun/three/examples/jsm/loaders/GLTFLoader.js": "../comun/three/examples/jsm/loaders/GLTFLoader.js?v=ddf7733-202611300949", "../comun/three/build/three.module.js": "../comun/three/build/three.module.js?v=ddf7733-202611300949", "../simrcd/js/sonido.js": "../simrcd/js/sonido.js?v=ddf7733-202611300949", "../simrcd/js/ui.js": "../simrcd/js/ui.js?v=ddf7733-202611300949", "../simrcd/js/e00.js": "../simrcd/js/e00.js?v=ddf7733-202611300949", "../simrcd/js/mundo.js": "../simrcd/js/mundo.js?v=ddf7733-202611300949", "../simrcd/js/e01.js": "../simrcd/js/e01.js?v=ddf7733-202611300949", "../simrcd/js/oficina.js": "../simrcd/js/oficina.js?v=ddf7733-202611300949", "../simrcd/js/docs.js": "../simrcd/js/docs.js?v=ddf7733-202611300949", "../simrcd/js/personas.js": "../simrcd/js/personas.js?v=ddf7733-202611300949", "../simrcd/js/vehiculos.js": "../simrcd/js/vehiculos.js?v=ddf7733-202611300949", "../simrcd/js/sim.js": "../simrcd/js/sim.js?v=ddf7733-202611300949", "../simrcd/js/geo.js": "../simrcd/js/geo.js?v=ddf7733-202611300949", "../simrcd/js/tex.js": "../simrcd/js/tex.js?v=ddf7733-202611300949", "../simrcd/js/motor.js": "../simrcd/js/motor.js?v=ddf7733-202611300949", "../simrcd/js/main.js": "../simrcd/js/main.js?v=ddf7733-202611300949", "../simrcd/js/momentos.js": "../simrcd/js/momentos.js?v=ddf7733-202611300949", "../simrcd/js/trazado.js": "../simrcd/js/trazado.js?v=ddf7733-202611300949", "../simrcd/js/fotos.js": "../simrcd/js/fotos.js?v=ddf7733-202611300949", "../simrcd/js/prueba-auto.js": "../simrcd/js/prueba-auto.js?v=ddf7733-202611300949", "../simrcd/js/etapa.js": "../simrcd/js/etapa.js?v=ddf7733-202611300949", "../simrcd/js/cielo.js": "../simrcd/js/cielo.js?v=ddf7733-202611300949", "../simrcd/js/estado.js": "../simrcd/js/estado.js?v=ddf7733-202611300949", "../simrcd/js/obra.js": "../simrcd/js/obra.js?v=ddf7733-202611300949", "./js/sonido.js": "./js/sonido.js?v=ddf7733-202611300949", "./js/juego.js": "./js/juego.js?v=ddf7733-202611300949", "./js/gente.js": "./js/gente.js?v=ddf7733-202611300949", "./js/prueba-auto.js": "./js/prueba-auto.js?v=ddf7733-202611300949", "./js/residuos3d.js": "./js/residuos3d.js?v=ddf7733-202611300949", "./js/3d/geo.js": "./js/3d/geo.js?v=ddf7733-202611300949", "./js/3d/edificio-armar.js": "./js/3d/edificio-armar.js?v=ddf7733-202611300949", "./js/3d/tex.js": "./js/3d/tex.js?v=ddf7733-202611300949", "./js/3d/motor.js": "./js/3d/motor.js?v=ddf7733-202611300949", "./js/3d/cielo.js": "./js/3d/cielo.js?v=ddf7733-202611300949", "./js/res/hogar.js": "./js/res/hogar.js?v=ddf7733-202611300949", "./js/res/oficina.js": "./js/res/oficina.js?v=ddf7733-202611300949", "./js/res/casa.js": "./js/res/casa.js?v=ddf7733-202611300949", "./js/res/punto.js": "./js/res/punto.js?v=ddf7733-202611300949", "./js/amb/cafeteria.js": "./js/amb/cafeteria.js?v=ddf7733-202611300949", "./js/amb/oficina.js": "./js/amb/oficina.js?v=ddf7733-202611300949", "./js/amb/lavaplatos.js": "./js/amb/lavaplatos.js?v=ddf7733-202611300949", "./js/amb/edificio.js": "./js/amb/edificio.js?v=ddf7733-202611300949", "./js/amb/logo.js": "./js/amb/logo.js?v=ddf7733-202611300949", "./js/amb/casa.js": "./js/amb/casa.js?v=ddf7733-202611300949"}}</script>
+<script type="module">
+import * as THREE from 'three';
+import * as M from './js/3d/motor.js';
+import * as geo from './js/3d/geo.js';
+import * as tex from './js/3d/tex.js';
+const q = new URLSearchParams(location.search), amb = q.get('amb') || 'casa';
+const K = { THREE, geo, tex, motor: M, MOVIL: M.MOVIL };
+const info = t => document.getElementById('info').textContent = t;
+try {
+  const escena = M.ESC.edificio.s;
+  let R = null; try { R = await import('./js/residuos3d.js'); } catch (e) { if (amb === 'residuos' || q.has('con')) console.warn('sin residuos3d.js', e); }
+  if (amb === 'edificio') {
+    const { armarEdificio } = await import('./js/3d/edificio-armar.js');
+    const ed = await armarEdificio(K, { escena, base: '../amb/' });
+    const n = q.has('piso') ? +q.get('piso') : -1; ed.mostrar(n);
+    const c = ed.camara(n); M.VISTA.edificio.target.fromArray(c.target); if (c.zoom) M.VISTA.edificio.zoom = c.zoom; if (c.tam) M.VISTA.edificio.tam = c.tam; if (c.az != null) M.VISTA.edificio.az = c.az;
+    if (q.has('con') && R && n >= 0) { const L = ed.lugares(n); L.residuos.forEach((s, i) => { const id = R.IDS[i % Math.max(1, R.IDS.length)]; if (!id) return; const m = R.modelo(id, K); m.position.fromArray(s.pos); escena.add(m); });
+      if (L.punto) { const p = R.punto(K); p.grupo.position.fromArray(L.punto.pos); p.grupo.rotation.y = L.punto.rot; escena.add(p.grupo); M.CADA_CUADRO.push(dt => p.animar(dt)); } }
+    for (const f of ed.animar) M.CADA_CUADRO.push(dt => f(dt, performance.now() / 1000));
+  } else if (amb === 'residuos') {
+    const ids = R.IDS || Object.keys(R.MODELOS || {});
+    const cols = Math.ceil(Math.sqrt(ids.length));
+    ids.forEach((id, i) => { const m = R.modelo(id, K); m.position.set((i % cols - (cols - 1) / 2) * .7, 0, Math.floor(i / cols) * .7 - 1); escena.add(m); M.etiqueta(m, id, { alto: .45 }); });
+    const p = R.punto(K); p.grupo.position.set(0, 0, -2.6); escena.add(p.grupo);
+    M.VISTA.edificio.target.set(0, .3, 0); M.VISTA.edificio.tam = 7;
+  } else {
+    const mod = await import(`./js/amb/${amb}.js`);
+    const r = mod.construir(K);
+    escena.add(r.grupo);
+    if (q.has('marcas')) {
+      for (const s of r.residuos || []) { const b = new THREE.Mesh(new THREE.SphereGeometry(.06, 16, 12), new THREE.MeshBasicMaterial({ color: 0xff3366 })); b.position.fromArray(s.pos); escena.add(b); M.etiqueta(b, s.id, { alto: .15 }); }
+      if (r.punto) { const b = new THREE.Mesh(new THREE.BoxGeometry(2.6, .05, .7), new THREE.MeshBasicMaterial({ color: 0x33aaff, transparent: true, opacity: .6 })); b.position.fromArray(r.punto.pos); b.rotation.y = r.punto.rot || 0; escena.add(b); }
+    }
+    if (q.has('con') && R) {
+      const ids = (R.IDS || []).slice(0, (r.residuos || []).length);
+      (r.residuos || []).forEach((s, i) => { if (!ids[i]) return; const m = R.modelo(ids[i], K); m.position.fromArray(s.pos); escena.add(m); });
+      if (r.punto) { const p = R.punto(K); p.grupo.position.fromArray(r.punto.pos); p.grupo.rotation.y = r.punto.rot || 0; escena.add(p.grupo); }
+    }
+    const c = r.camara || {}; if (c.target) M.VISTA.edificio.target.fromArray(c.target); if (c.zoom) M.VISTA.edificio.zoom = c.zoom; if (c.tam) M.VISTA.edificio.tam = c.tam; if (c.az != null) M.VISTA.edificio.az = c.az;
+    if (r.animar) M.CADA_CUADRO.push(dt => r.animar(dt, performance.now() / 1000));
+  }
+  await M.precalentar(); M.arrancar();
+  info(`ambiente: ${amb}`); setTimeout(() => window.FOTO_LISTA = true, 600);
+} catch (e) { console.error(e); info('ERROR: ' + e.message); window.FOTO_ERROR = String(e && e.stack || e); }
+</script>
+</body>
+</html>

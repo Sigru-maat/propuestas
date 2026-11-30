@@ -1,0 +1,499 @@
+{
+ "¡Así se juega! Cuando sea su turno, opriman Iniciar: suena el pitazo y arranca su tiempo. En cada piso, cada equipo tiene un turno de 30 segundos.": {
+  "archivo": "36fa4f2469ba4a4b",
+  "origen": "instrucciones 1",
+  "caracteres": 146,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:56"
+ },
+ "¡Así se juega! Cuando sea su turno, opriman Iniciar: suena el pitazo y arranca su tiempo. En cada piso, cada equipo tiene un turno de un minuto.": {
+  "archivo": "8e68b5d56dd18936",
+  "origen": "instrucciones 1",
+  "caracteres": 144,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:56"
+ },
+ "¡Así se juega! Cuando sea su turno, opriman Iniciar: suena el pitazo y arranca su tiempo. En cada piso, cada equipo tiene un turno de un minuto y medio.": {
+  "archivo": "b9d19a420098d6a1",
+  "origen": "instrucciones 1",
+  "caracteres": 152,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:56"
+ },
+ "¡Así se juega! Cuando sea su turno, opriman Iniciar: suena el pitazo y arranca su tiempo. En cada piso, cada equipo tiene dos turnos de 30 segundos.": {
+  "archivo": "0ed698c0d52c51f9",
+  "origen": "instrucciones 1",
+  "caracteres": 148,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:56"
+ },
+ "¡Así se juega! Cuando sea su turno, opriman Iniciar: suena el pitazo y arranca su tiempo. En cada piso, cada equipo tiene dos turnos de un minuto.": {
+  "archivo": "ed7a3dc40fdd692f",
+  "origen": "instrucciones 1",
+  "caracteres": 146,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:56"
+ },
+ "¡Así se juega! Cuando sea su turno, opriman Iniciar: suena el pitazo y arranca su tiempo. En cada piso, cada equipo tiene dos turnos de un minuto y medio.": {
+  "archivo": "9589d1f0f7064c56",
+  "origen": "instrucciones 1",
+  "caracteres": 154,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:56"
+ },
+ "Busquen la luz verde y toquen el residuo, o su marquita con el signo de pregunta.": {
+  "archivo": "8ed4c3cc1ede0603",
+  "origen": "instrucciones",
+  "caracteres": 81,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:56"
+ },
+ "Después elijan su caneca, con estos botones o tocándola en el punto ecológico.": {
+  "archivo": "50155bd8f8a8dbf8",
+  "origen": "instrucciones",
+  "caracteres": 78,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:56"
+ },
+ "Si tiene líquido, Vaciar. Si tiene comida pegada, Lavar: al lavarlo también se vacía. Usen los botones o toquen el lavaplatos o el balde de cunchos. Y ahí sí, a su caneca.": {
+  "archivo": "c3180470149c671a",
+  "origen": "instrucciones",
+  "caracteres": 171,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:56"
+ },
+ "Más rápido, más puntos. Cada error resta. ¿Listos?": {
+  "archivo": "8a1ba8220941f42b",
+  "origen": "instrucciones",
+  "caracteres": 50,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:56"
+ },
+ "Empezamos el día en el apartamento de una pareja con su bebé y su perro: cocina, baño y sala.": {
+  "archivo": "4635a67346f422fc",
+  "origen": "piso casa",
+  "caracteres": 93,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:56"
+ },
+ "Llegamos a la oficina. Papeles, la impresora, el tinto… y un recipiente para los cunchos junto al punto ecológico.": {
+  "archivo": "412d12e91c50529d",
+  "origen": "piso oficina",
+  "caracteres": 114,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:56"
+ },
+ "Hora del almuerzo en la cafetería del edificio. Aquí se junta lo de todos: comida, café, empaques…": {
+  "archivo": "2b1e1ea347d2044d",
+  "origen": "piso cafeteria",
+  "caracteres": 98,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:56"
+ },
+ "No es líquido: tiene comida pegada. Eso se lava.": {
+  "archivo": "50036c0a0c25688c",
+  "origen": "vaciar y lavar",
+  "caracteres": 48,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:56"
+ },
+ "No tiene líquido: no hace falta vaciarlo.": {
+  "archivo": "2dda221b79cfaf5e",
+  "origen": "vaciar y lavar",
+  "caracteres": 41,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:56"
+ },
+ "Ya está listo.": {
+  "archivo": "fc1cfd8ba1339ccb",
+  "origen": "vaciar y lavar",
+  "caracteres": 14,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:56"
+ },
+ "Ese no se lava: va a la negra por lo que es.": {
+  "archivo": "a88748aad822a990",
+  "origen": "vaciar y lavar",
+  "caracteres": 44,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:56"
+ },
+ "No hace falta lavarlo.": {
+  "archivo": "253c682310b30f0d",
+  "origen": "vaciar y lavar",
+  "caracteres": 22,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:56"
+ },
+ "Listo. Con vaciarla bastaba: así se ahorra agua. ¿A qué caneca va?": {
+  "archivo": "107f5dd920b9ecaf",
+  "origen": "vaciar y lavar",
+  "caracteres": 66,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:56"
+ },
+ "¡Bien! El cuncho no va a la caneca. Ahora sí, ¿a cuál va?": {
+  "archivo": "5c14b83b4ad0298a",
+  "origen": "vaciar y lavar",
+  "caracteres": 57,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:56"
+ },
+ "¡Limpio! Así sí se aprovecha. ¿A qué caneca va?": {
+  "archivo": "f42e88bd10fdee58",
+  "origen": "vaciar y lavar",
+  "caracteres": 47,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:56"
+ },
+ "¡Perfecto!": {
+  "archivo": "7835eeda90d93869",
+  "origen": "reacción bien",
+  "caracteres": 10,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:56"
+ },
+ "¡Eso es!": {
+  "archivo": "f9746d8c7c05f246",
+  "origen": "reacción bien",
+  "caracteres": 8,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:56"
+ },
+ "¡Excelente!": {
+  "archivo": "de0a93715f39f25b",
+  "origen": "reacción bien",
+  "caracteres": 11,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:56"
+ },
+ "¡Bien preparado!": {
+  "archivo": "302fb62817231915",
+  "origen": "reacción prep",
+  "caracteres": 16,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:56"
+ },
+ "¡Así se hace!": {
+  "archivo": "9fedcab4c20bd8b7",
+  "origen": "reacción prep",
+  "caracteres": 13,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:56"
+ },
+ "¡Tres seguidos!": {
+  "archivo": "883354b60bb3ffcd",
+  "origen": "reacción racha",
+  "caracteres": 15,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:56"
+ },
+ "¡Van en racha!": {
+  "archivo": "a11bb1de1ac8f04c",
+  "origen": "reacción racha",
+  "caracteres": 14,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:56"
+ },
+ "Se acepta, pero se perdió el material.": {
+  "archivo": "280ba3cf6da62b13",
+  "origen": "reacción flojo",
+  "caracteres": 38,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:56"
+ },
+ "Faltó vaciarlo.": {
+  "archivo": "0d31d79ece30df4c",
+  "origen": "reacción sucioV",
+  "caracteres": 15,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:56"
+ },
+ "Faltó lavarlo.": {
+  "archivo": "c7d3c228d6a4ccbe",
+  "origen": "reacción sucioL",
+  "caracteres": 14,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:56"
+ },
+ "Esa no es la caneca.": {
+  "archivo": "265ba20c82b91a36",
+  "origen": "reacción mal",
+  "caracteres": 20,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:56"
+ },
+ "Uy, no va ahí.": {
+  "archivo": "34e882c44173c289",
+  "origen": "reacción mal",
+  "caracteres": 14,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:56"
+ },
+ "¡Ojo! Con los peligrosos hay que tener cuidado.": {
+  "archivo": "05a8bcd17ec28372",
+  "origen": "reacción peligro",
+  "caracteres": 47,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:56"
+ },
+ "¡A separar!": {
+  "archivo": "653844e4ef87e1ac",
+  "origen": "reacción ya",
+  "caracteres": 11,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:56"
+ },
+ "¡Tiempo!": {
+  "archivo": "0d74d135ca2b44ed",
+  "origen": "reacción tiempo",
+  "caracteres": 8,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:56"
+ },
+ "¡Listo este piso!": {
+  "archivo": "bf67ba932e48815c",
+  "origen": "reacción piso",
+  "caracteres": 17,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:56"
+ },
+ "Consejo para reducir: Compra solo lo necesario: evita las compras impulsivas.": {
+  "archivo": "eeca306777853eae",
+  "origen": "consejo casa",
+  "caracteres": 77,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:56"
+ },
+ "Consejo para reducir: Prefiere productos durables, reparables y de buena calidad: duran más y no se vuelven residuo pronto.": {
+  "archivo": "adc9e74661a46528",
+  "origen": "consejo casa",
+  "caracteres": 123,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:56"
+ },
+ "Consejo para reducir: Elige marcas con menos empaque o con envases retornables.": {
+  "archivo": "4f87433e8aa5c3f6",
+  "origen": "consejo casa",
+  "caracteres": 79,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:56"
+ },
+ "Consejo para reducir: Prioriza los productos locales: menos huella de transporte.": {
+  "archivo": "d4cc56a5cae4f1f9",
+  "origen": "consejo casa",
+  "caracteres": 81,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:56"
+ },
+ "Consejo para reducir: Desconfía de las promociones «lleve 3 y pague 2»: muchas veces terminan en sobreconsumo.": {
+  "archivo": "03d9e31225dcd332",
+  "origen": "consejo casa",
+  "caracteres": 110,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:56"
+ },
+ "Consejo para reducir: Compra a granel y lleva tus propios envases.": {
+  "archivo": "3d1dce5fb956ae8b",
+  "origen": "consejo casa",
+  "caracteres": 66,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:56"
+ },
+ "Consejo para reducir: Usa bolsas reutilizables para el mercado y las frutas.": {
+  "archivo": "b9d1b237e389d888",
+  "origen": "consejo casa",
+  "caracteres": 76,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:56"
+ },
+ "Consejo para reducir: Evita productos con empaque innecesario o multicapa.": {
+  "archivo": "ede30277c54ff2aa",
+  "origen": "consejo casa",
+  "caracteres": 74,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:57"
+ },
+ "Consejo para reducir: Elige presentaciones recargables (refill) para el jabón y el champú.": {
+  "archivo": "a030d379bfdd82ff",
+  "origen": "consejo casa",
+  "caracteres": 90,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:57"
+ },
+ "Consejo para reducir: Reutiliza los frascos de vidrio para guardar granos y alimentos.": {
+  "archivo": "ca845e59b3a84bbe",
+  "origen": "consejo casa",
+  "caracteres": 86,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:57"
+ },
+ "Consejo para reducir: Dale segunda vida a las bolsas, cajas y empaques.": {
+  "archivo": "b827cf8ae2cbdc07",
+  "origen": "consejo casa",
+  "caracteres": 71,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:57"
+ },
+ "Consejo para reducir: Repara la ropa, los electrodomésticos y los muebles antes de reemplazarlos.": {
+  "archivo": "b425def63c57c4ca",
+  "origen": "consejo casa",
+  "caracteres": 97,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:57"
+ },
+ "Consejo para reducir: Dona lo que todavía funciona: la ropa y los juguetes del bebé le sirven a otra familia.": {
+  "archivo": "2fc811d074672f68",
+  "origen": "consejo casa",
+  "caracteres": 109,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:57"
+ },
+ "Consejo para reducir: Lava los envases, escúrrelos y sécalos antes de la bolsa blanca, y aplasta botellas y cajas para que ocupen menos.": {
+  "archivo": "5d2238fc5433c92d",
+  "origen": "consejo casa",
+  "caracteres": 136,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:57"
+ },
+ "Consejo para reducir: No mezcles los reciclables con los orgánicos o los sanitarios: un solo residuo sucio daña toda la bolsa blanca.": {
+  "archivo": "1245016a3ccebd18",
+  "origen": "consejo casa",
+  "caracteres": 133,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:57"
+ },
+ "Consejo para reducir: Imprime solo lo necesario y a doble cara; lo demás, compártelo en digital.": {
+  "archivo": "9ff4b9f5c084317d",
+  "origen": "consejo oficina",
+  "caracteres": 96,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:57"
+ },
+ "Consejo para reducir: Usa termo y taza propios en el puesto: cero vasos desechables.": {
+  "archivo": "28714d3da233d486",
+  "origen": "consejo oficina",
+  "caracteres": 84,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:57"
+ },
+ "Consejo para reducir: Repara antes de reemplazar: un mouse o un cable a veces tiene arreglo.": {
+  "archivo": "802206c6c82b80f3",
+  "origen": "consejo oficina",
+  "caracteres": 92,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:57"
+ },
+ "Consejo para reducir: Dona los equipos que todavía funcionan.": {
+  "archivo": "67e08d4106d61b41",
+  "origen": "consejo oficina",
+  "caracteres": 61,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:57"
+ },
+ "Consejo para reducir: Reutiliza las hojas impresas por una cara como papel de notas, y las cajas y sobres para enviar documentos.": {
+  "archivo": "ee1b802d0850cf88",
+  "origen": "consejo oficina",
+  "caracteres": 129,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:57"
+ },
+ "Consejo para reducir: Trae el almuerzo en un recipiente propio y usa cubiertos lavables.": {
+  "archivo": "1b899005aa4f9124",
+  "origen": "consejo cafeteria",
+  "caracteres": 88,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:57"
+ },
+ "Consejo para reducir: Usa la azucarera y la cuchara en lugar de sobrecitos y mezcladores.": {
+  "archivo": "097993ad491a9391",
+  "origen": "consejo cafeteria",
+  "caracteres": 89,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:57"
+ },
+ "Consejo para reducir: Pide solo lo que te vas a comer: lo que no se sirve, no se bota.": {
+  "archivo": "b353dc215277455b",
+  "origen": "consejo cafeteria",
+  "caracteres": 86,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:57"
+ },
+ "Consejo para reducir: Lleva tu termo o tu botella reutilizable para el agua y el tinto.": {
+  "archivo": "3cb9f707befda915",
+  "origen": "consejo cafeteria",
+  "caracteres": 87,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:57"
+ },
+ "Consejo para reducir: Prefiere empaques compostables solo donde haya cómo gestionarlos.": {
+  "archivo": "99a887f217fa3dc4",
+  "origen": "consejo cafeteria",
+  "caracteres": 87,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:57"
+ },
+ "Momento de decidir. Piénsenlo en equipo.": {
+  "archivo": "4940dd84b06b43e7",
+  "origen": "momento",
+  "caracteres": 40,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:57"
+ },
+ "¡Gracias por ayudarme a hacerle mantenimiento a la creación! Separar en la casa y en la oficina es cuidar el planeta.": {
+  "archivo": "d02a48cdddcae7b8",
+  "origen": "gracias",
+  "caracteres": 117,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:57"
+ },
+ "¿Volvemos al inicio? Se pierde el puntaje de esta clase.": {
+  "archivo": "953d3e1e1c57d51d",
+  "origen": "salir",
+  "caracteres": 56,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-27 16:57"
+ },
+ "¡Pregunta Mat!": {
+  "archivo": "27370941c6e741a6",
+  "origen": "reacción pregunta",
+  "caracteres": 14,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-28 23:53"
+ },
+ "¡Muy bien hecho!": {
+  "archivo": "f4820791ec445f9d",
+  "origen": "reacción bien",
+  "caracteres": 16,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-29 00:26"
+ },
+ "¡Lo logramos! Pero esto apenas comienza…": {
+  "archivo": "c8f8fa18f38787a1",
+  "origen": "logramos",
+  "caracteres": 40,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-29 00:34"
+ },
+ "Cuando cada uno hace su parte, todo vuelve a fluir. ¡El equilibrio está en nuestras manos!": {
+  "archivo": "efd941d73a68553f",
+  "origen": "fluir",
+  "caracteres": 90,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-29 00:34"
+ },
+ "¡Hey! No todo salió perfecto… y eso está bien. Ahora sabemos qué debemos mejorar. Porque separar mejor comienza por aprender.": {
+  "archivo": "3fc19a5df58b5544",
+  "origen": "aprender",
+  "caracteres": 125,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-29 00:34"
+ },
+ "¡Hola! Soy Mat y el planeta necesita tu ayuda. Hay residuos por todas partes… pero muchos esconden una nueva oportunidad. Tu misión será descubrir cómo reducirlos, reutilizarlos y separarlos correctamente. Prepárate para superar desafíos en casa, la oficina y la cafetería. ¡Pon a prueba tus habilidades y demuestra de qué estás hecho! ¡La misión Separá comienza ahora, arma tus equipos!": {
+  "archivo": "0d49b9b436327b6f",
+  "origen": "bienvenida",
+  "caracteres": 387,
+  "voz": "imFXYz8XIletRKLZZQaA",
+  "fecha": "2026-11-29 11:49"
+ }
+}

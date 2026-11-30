@@ -1,0 +1,354 @@
+{
+  "id": "E01",
+  "n": "Preliminares",
+  "corto": "Preliminares",
+  "estado": "por validar",
+  "dias": 30,
+  "maatilda": {
+    "intro": "Hoy empieza la obra. En cuatro semanas el proyecto tiene que quedar listo para trabajar: puntos de almacenamiento, cerramiento, campamento y las medidas de control.",
+    "reunion": "La reunión es en el proyecto. El maestro y los contratistas ya saben qué hacer; tú vigilas que los residuos tengan dónde ir desde el primer día.",
+    "puntos": "La cuadrilla está construyendo los puntos donde los dejaste en el plano.",
+    "cerramiento": "Los recortes de lámina y los empaques ya tienen dónde ir. Fíjate si la cuadrilla los separa bien.",
+    "campamento": "Llegan los contenedores del campamento y los baños. El camión grúa los pone en su sitio.",
+    "cierre": "El proyecto está listo. Mañana empieza el trabajo con el terreno, y los residuos ya tienen dónde ir.",
+    "pausa": "La obra te espera. Cuando quieras, sigue."
+  },
+  "reunion": {
+    "lugar": "En el proyecto, junto a la entrada",
+    "asisten": [
+      "director",
+      "residente",
+      "maestro",
+      "sst",
+      "contratista",
+      "almacenista"
+    ],
+    "dialogo": [
+      {
+        "quien": "director",
+        "t": "Arrancamos. Tenemos cuatro semanas de preliminares. Maestro, ¿qué necesita?"
+      },
+      {
+        "quien": "maestro",
+        "t": "Mañana llega el material y empiezo con la cuadrilla."
+      },
+      {
+        "quien": "contratista",
+        "t": "Yo traigo los postes y la lámina del cerramiento."
+      },
+      {
+        "quien": "sst",
+        "t": "Antes de que nadie entre a trabajar, va la inducción."
+      },
+      {
+        "quien": "director",
+        "t": "Residente: los puntos de almacenamiento, las medidas de control y que todo residuo tenga dónde ir."
+      }
+    ]
+  },
+  "tareas": [
+    {
+      "id": "T1",
+      "t": "Decidir qué se construye primero",
+      "donde": "campo",
+      "quien": "Tú y el maestro",
+      "tuya": true,
+      "ob": "OB-ALMACEN",
+      "momento": "M1"
+    },
+    {
+      "id": "T2",
+      "t": "Construir los puntos de almacenamiento",
+      "donde": "campo",
+      "quien": "Cuadrilla del maestro",
+      "tuya": false,
+      "ob": "OB-ALMACEN"
+    },
+    {
+      "id": "T3",
+      "t": "Revisar los puntos construidos",
+      "donde": "campo",
+      "quien": "Tú",
+      "tuya": true,
+      "ob": "OB-ALMACEN",
+      "momento": "M2"
+    },
+    {
+      "id": "T4",
+      "t": "Cerramiento del frente",
+      "donde": "campo",
+      "quien": "Contratista del cerramiento",
+      "tuya": false,
+      "ob": null
+    },
+    {
+      "id": "T5",
+      "t": "Vigilar la separación en la fuente",
+      "donde": "campo",
+      "quien": "Tú",
+      "tuya": true,
+      "ob": "OB-SEPARAR",
+      "momento": "M3"
+    },
+    {
+      "id": "T6",
+      "t": "Campamento, baños y portería",
+      "donde": "campo",
+      "quien": "Almacenista y maestro",
+      "tuya": false,
+      "ob": null
+    },
+    {
+      "id": "T7",
+      "t": "Medidas de control de la obra",
+      "donde": "campo",
+      "quien": "Tú y SST",
+      "tuya": true,
+      "ob": "OB-ALMACEN",
+      "momento": "M4"
+    },
+    {
+      "id": "T8",
+      "t": "Inducción a los contratistas",
+      "donde": "campo",
+      "quien": "Tú y SST",
+      "tuya": true,
+      "ob": "OB-COMPETENCIA",
+      "momento": "M5"
+    }
+  ],
+  "momentos": {
+    "M1": {
+      "titulo": "¿Qué se construye primero?",
+      "ob": "OB-ALMACEN",
+      "situacion": "El contratista quiere empezar mañana con el cerramiento y el maestro con el campamento. Todo eso va a dejar recortes, empaques y bolsas.",
+      "pregunta": "¿Qué tiene que estar listo antes que lo demás?",
+      "opciones": [
+        {
+          "t": "Los puntos de almacenamiento, para que los primeros residuos tengan dónde ir",
+          "ok": true
+        },
+        {
+          "t": "El cerramiento, y los residuos se amontonan mientras tanto en una esquina",
+          "ok": false,
+          "x": "Lo que se amontona se mezcla y se moja: ya no se aprovecha."
+        },
+        {
+          "t": "El campamento; los residuos se ven después",
+          "ok": false,
+          "x": "El campamento también deja empaques y recortes desde el primer día."
+        }
+      ],
+      "por_que": "Antes de que salga el primer residuo, los puntos de almacenamiento tienen que existir. Así nada se mezcla desde el principio."
+    },
+    "M2": {
+      "titulo": "Revisión de los puntos construidos",
+      "ob": "OB-ALMACEN",
+      "situacion": "La cuadrilla dice que terminó. Recorre cada punto y revisa que cumpla. Toca cada punto en la obra.",
+      "chequeo": {
+        "separacion": "Separado por tipo",
+        "barrera": "Barrera visual o muros",
+        "drenaje": "Placa con pendiente y drenaje",
+        "senal": "Señal con el tipo de residuo",
+        "cubierta": "Cubierto de la lluvia",
+        "dique": "Dique contra derrames"
+      },
+      "fallas": [
+        {
+          "punto": "peligrosos",
+          "item": "dique",
+          "t": "Peligrosos no tiene el dique contra derrames."
+        },
+        {
+          "punto": "reciclables",
+          "item": "cubierta",
+          "t": "Papel, cartón y plásticos quedaron sin techo."
+        },
+        {
+          "punto": "madera",
+          "item": "senal",
+          "t": "Madera no tiene su señal."
+        }
+      ],
+      "por_que": "Cada punto separado por tipo, señalizado, con drenaje y control de partículas. El papel y la madera bajo cubierta; los peligrosos, además, con dique."
+    },
+    "M3": {
+      "titulo": "Un empaque en el lugar equivocado",
+      "ob": "OB-SEPARAR",
+      "situacion": "Un ayudante del cerramiento acaba de tirar el plástico de los empaques en el punto de madera.",
+      "pregunta": "¿Qué haces?",
+      "opciones": [
+        {
+          "t": "Hablar con él ahí mismo: le muestras el punto correcto y por qué no se mezcla",
+          "ok": true
+        },
+        {
+          "t": "Sacarlo tú, sin decirle nada",
+          "ok": false,
+          "x": "Mañana lo vuelve a hacer: el que separa en la fuente es él."
+        },
+        {
+          "t": "Dejarlo: es poquito",
+          "ok": false,
+          "x": "La madera con plástico ya no la recibe el aprovechador."
+        },
+        {
+          "t": "Llamarle la atención delante de todos",
+          "ok": false,
+          "x": "Regañar no enseña: mostrar el punto correcto y el porqué sí."
+        }
+      ],
+      "por_que": "Separar en la fuente le toca a quien genera el residuo. Corregir en el momento, mostrando el porqué, es lo que cambia la costumbre."
+    },
+    "M4": {
+      "titulo": "Medidas de control",
+      "ob": "OB-ALMACEN",
+      "situacion": "Antes de que salga la primera volqueta, la obra tiene que controlar el polvo, el barro y los sedimentos.",
+      "pregunta": "Marca las medidas que vas a instalar.",
+      "opciones": [
+        {
+          "id": "llantas",
+          "t": "Lavado de llantas a la salida",
+          "ok": true
+        },
+        {
+          "id": "sumideros",
+          "t": "Protección de los sumideros de la calle",
+          "ok": true
+        },
+        {
+          "id": "arbol",
+          "t": "Protección de los árboles del andén",
+          "ok": true
+        },
+        {
+          "id": "humectar",
+          "t": "Humectar los acopios de pétreos",
+          "ok": true
+        },
+        {
+          "id": "quemar",
+          "t": "Quemar los empaques para que no se vuelen",
+          "ok": false
+        },
+        {
+          "id": "calle",
+          "t": "Dejar los materiales en el andén para ganar espacio",
+          "ok": false
+        }
+      ],
+      "por_que": "El barro de las llantas, el polvo y los sedimentos terminan en la calle, los sumideros y los árboles. Se controlan antes de que salga el primer viaje."
+    },
+    "M5": {
+      "titulo": "Inducción a los contratistas",
+      "ob": "OB-COMPETENCIA",
+      "situacion": "Llegaron las cuadrillas que van a trabajar en la obra. Antes de entrar, reciben la inducción.",
+      "temas_pregunta": "¿Qué no puede faltar en la charla de residuos?",
+      "temas": [
+        {
+          "t": "Dónde está cada punto y qué va en cada uno",
+          "ok": true
+        },
+        {
+          "t": "Qué es peligroso y cómo se maneja",
+          "ok": true
+        },
+        {
+          "t": "Lo que nunca se hace: quemar, botar en la calle, mezclar",
+          "ok": true
+        },
+        {
+          "t": "El precio de la chatarra",
+          "ok": false
+        }
+      ],
+      "cert_pregunta": "Revisa quiénes van a manipular escombros. Uno no tiene la certificación de competencia. ¿Qué haces?",
+      "cert_opciones": [
+        {
+          "t": "No manipula escombros hasta que se certifique; mientras tanto, otra labor",
+          "ok": true
+        },
+        {
+          "t": "Que trabaje y después se certifica",
+          "ok": false,
+          "x": "En Bogotá, quien manipula RCD debe tener la certificación."
+        },
+        {
+          "t": "Despedirlo",
+          "ok": false,
+          "x": "No hace falta: se le asigna otra labor y se gestiona la certificación."
+        }
+      ],
+      "personal": [
+        {
+          "n": "Wilson",
+          "rol": "Ayudante de obra",
+          "cert": true
+        },
+        {
+          "n": "Yeison",
+          "rol": "Ayudante de obra",
+          "cert": false
+        },
+        {
+          "n": "Luz Marina",
+          "rol": "Oficial",
+          "cert": true
+        },
+        {
+          "n": "Jhon Fredy",
+          "rol": "Aseo y punto limpio",
+          "cert": true
+        }
+      ],
+      "por_que": "Cada persona que entra sabe dónde va cada residuo. En Bogotá, además, quien manipula escombros debe tener la certificación de competencia laboral."
+    }
+  },
+  "escalones": {
+    "2": "Tienes pendiente: {tarea}. Toca la tarjeta que está brillando.",
+    "3": "Mira lo que pasaría si no se hace.",
+    "4": "Hagámoslo en equipo. Te muestro cada paso."
+  },
+  "avances": {
+    "M1": "Si se empieza por el cerramiento, los recortes y empaques se amontonan y se mezclan. Así se ve.",
+    "M2": "Un punto sin techo deja el cartón mojado; sin dique, un derrame llega al suelo.",
+    "M3": "Si nadie corrige, el punto de madera termina lleno de plástico y ningún aprovechador lo recibe.",
+    "M4": "Sin lavado de llantas ni sumideros protegidos, el barro de la obra termina en la calle.",
+    "M5": "Sin inducción, cada cuadrilla bota donde puede."
+  },
+  "entregables": [
+    {
+      "id": "acta",
+      "n": "Acta de inicio con el {registro}",
+      "de": "inicio"
+    },
+    {
+      "id": "puntos",
+      "n": "Puntos de almacenamiento construidos y revisados",
+      "de": "M2"
+    },
+    {
+      "id": "medidas",
+      "n": "Medidas de control instaladas",
+      "de": "M4"
+    },
+    {
+      "id": "induccion",
+      "n": "Registro de la inducción",
+      "de": "M5"
+    },
+    {
+      "id": "cert",
+      "n": "Certificaciones de competencia del personal",
+      "de": "M5",
+      "solo": "bogota"
+    }
+  ],
+  "cierre": {
+    "preguntas": [
+      "En tu obra, ¿qué se construyó primero: el cerramiento o los puntos de almacenamiento?",
+      "¿Quién corrige al que bota mal, y cómo lo hace?",
+      "¿Qué medida de control le falta a tu obra hoy?"
+    ]
+  }
+}
